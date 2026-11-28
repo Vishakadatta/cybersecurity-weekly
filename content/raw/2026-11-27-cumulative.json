@@ -2446,5 +2446,60 @@
     "publishedDate": "2026-11-20T14:17:33+00:00",
     "scrapedAt": "2026-11-28T04:54:27.244078+00:00",
     "cve_ids_scraped": []
+  },
+  {
+    "id": "98be6a877e816947",
+    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+    "summary_raw": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+    "publishedDate": "2026-11-28T13:38:11+05:30",
+    "scrapedAt": "2026-11-28T21:59:49.723990+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "0682af214998d416",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "summary_raw": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "publishedDate": "2026-11-28T12:45:59-05:00",
+    "scrapedAt": "2026-11-28T21:59:50.903315+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "f8b6c594d05d4108",
+    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+    "summary_raw": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "publishedDate": "2026-11-28T10:32:49-05:00",
+    "scrapedAt": "2026-11-28T21:59:50.903441+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "bcb521b51d6d40af",
+    "title": "AI Is Exposing Problems Security Has Lived With for Years",
+    "summary_raw": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+    "source": "Dark Reading",
+    "source_kind": "journalism",
+    "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+    "publishedDate": "2026-11-25T14:06:06+00:00",
+    "scrapedAt": "2026-11-28T21:59:52.332717+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "c8a3b87b2f68a2cf",
+    "title": "What Chasing the Holy Grail of Hacking Was Like",
+    "summary_raw": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes \u2014 and why finding it raised bigger questions about the future of vulnerability research.",
+    "source": "Dark Reading",
+    "source_kind": "journalism",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+    "publishedDate": "2026-11-24T23:30:19+00:00",
+    "scrapedAt": "2026-11-28T21:59:52.332911+00:00",
+    "cve_ids_scraped": []
   }
 ]
