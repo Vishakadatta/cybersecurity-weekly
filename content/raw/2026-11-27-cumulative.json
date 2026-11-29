@@ -2501,5 +2501,93 @@
     "publishedDate": "2026-11-24T23:30:19+00:00",
     "scrapedAt": "2026-11-28T21:59:52.332911+00:00",
     "cve_ids_scraped": []
+  },
+  {
+    "id": "cdf628ffcec0124c",
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "summary_raw": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "publishedDate": "2026-11-29T10:16:42-05:00",
+    "scrapedAt": "2026-11-29T22:01:48.479787+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "f5da9e15c2fe7add",
+    "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+    "summary_raw": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "publishedDate": "2026-11-29T09:20:29-05:00",
+    "scrapedAt": "2026-11-29T22:01:48.479852+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "3f9daa7d306ec37d",
+    "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+    "summary_raw": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one that does a bit more than simply obfuscate code: obfuscator&#x5b;.&#x5d;tools.&#xd;",
+    "source": "SANS Internet Storm Center",
+    "source_kind": "journalism",
+    "url": "https://isc.sans.edu/diary/rss/33556",
+    "publishedDate": "2026-11-29T21:02:10+00:00",
+    "scrapedAt": "2026-11-29T22:02:03.589277+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "8754918e77039c9a",
+    "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+    "summary_raw": "The \"SANS 2026 Holiday Hack Challenge&#xe2;&#x201e;&#xa2;: The Pyramid on the Ice\" is now open and can be found here.&#xd;",
+    "source": "SANS Internet Storm Center",
+    "source_kind": "journalism",
+    "url": "https://isc.sans.edu/diary/rss/33544",
+    "publishedDate": "2026-11-29T09:24:12+00:00",
+    "scrapedAt": "2026-11-29T22:02:03.589336+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "9c2cc9671e448ec4",
+    "title": "&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+    "summary_raw": "YARA-X&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s 1.24.0 release brings 8 improvements and 15 bugfixes.&#xd;",
+    "source": "SANS Internet Storm Center",
+    "source_kind": "journalism",
+    "url": "https://isc.sans.edu/diary/rss/33542",
+    "publishedDate": "2026-11-29T09:23:32+00:00",
+    "scrapedAt": "2026-11-29T22:02:03.589380+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "f6d16680c26547a3",
+    "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+    "summary_raw": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.&#xd;",
+    "source": "SANS Internet Storm Center",
+    "source_kind": "journalism",
+    "url": "https://isc.sans.edu/diary/rss/33540",
+    "publishedDate": "2026-11-29T09:21:14+00:00",
+    "scrapedAt": "2026-11-29T22:02:03.589437+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "e6b3601ca18e8382",
+    "title": "DSA-6669-1 rails - security update",
+    "summary_raw": "<a href=\"https://security-tracker.debian.org/tracker/DSA-6669-1\">https://security-tracker.debian.org/tracker/DSA-6669-1</a>",
+    "source": "Debian Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://lists.debian.org/debian-security-announce/2026/msg00591.html",
+    "publishedDate": "2026-11-29T00:00:00+00:00",
+    "scrapedAt": "2026-11-29T22:02:36.887863+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "baf37a105992727a",
+    "title": "DSA-6668-1 symfony - security update",
+    "summary_raw": "<a href=\"https://security-tracker.debian.org/tracker/DSA-6668-1\">https://security-tracker.debian.org/tracker/DSA-6668-1</a>",
+    "source": "Debian Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://lists.debian.org/debian-security-announce/2026/msg00590.html",
+    "publishedDate": "2026-11-29T00:00:00+00:00",
+    "scrapedAt": "2026-11-29T22:02:36.887898+00:00",
+    "cve_ids_scraped": []
   }
 ]
