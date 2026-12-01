@@ -10,12 +10,48 @@
       "done": []
     },
     "finalize": {
-      "status": "pending",
-      "done_clusters": [],
+      "status": "complete",
+      "done_clusters": [
+        "129f33d824aac7d9",
+        "ddd4588c0500e8e2",
+        "5ed109bdec8fc96b",
+        "2f1dd5d0dc174535",
+        "32b9225dee01d93d",
+        "7c318c579a5e5083",
+        "c99f6196b3b43301",
+        "d22715ecce2a1eea",
+        "173299a167b044af",
+        "29ebe1f0746370c9",
+        "32f6f7d5fad6f898",
+        "e067fccfe8b0af7f",
+        "63527bca19333959",
+        "d93b054b6aa7affa",
+        "5c8e743744c34c15",
+        "bd8959d5f250b9cf",
+        "6492abd6391c4e7e",
+        "faece423dc5126f8",
+        "734efdc2d1185752",
+        "3b201697d184d6e8",
+        "6de6a0aa30ca40ea",
+        "1f55a0148532936f",
+        "89115251b7dd8e69",
+        "8d15a563de373bd8",
+        "2357990c49651dbc",
+        "6c9e7ba719a5c427",
+        "14fe547a82385c65",
+        "e101e1e45e00489e",
+        "f912dc6a6e2e343a",
+        "9968adeeb0a8ee18",
+        "4c6ff2222c00b355",
+        "89f481ffaff30fae",
+        "a15e56392b44a3a6",
+        "b8cdb74cfb54506f",
+        "4dede979eeaaa8a2"
+      ],
       "assembly_done": false,
       "intro_done": false
     }
   },
   "token_tally": {},
-  "updated_at": "2026-11-28T22:08:06.756748+00:00"
+  "updated_at": "2026-12-01T00:45:13.993355+00:00"
 }

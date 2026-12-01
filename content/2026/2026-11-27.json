@@ -1,0 +1,312 @@
+{
+  "edition": "2026-11-27",
+  "year": "2026",
+  "editionLabel": "Nov 20 \u2013 27, 2026",
+  "generatedAt": "2026-12-01T00:45:13.982237+00:00",
+  "subjectLine": "Critical Exploits in Drupal, Cacti, and ScreenConnect; Supply Chain Attacks Target Developers",
+  "weekIntro": "This week, we are tracking a surge in critical unauthenticated RCE vulnerabilities across widely used infrastructure tools like Drupal, Cacti, and ScreenConnect. Furthermore, threat actors are aggressively targeting the software supply chain through poisoned NuGet packages and compromised GitHub accounts, necessitating an immediate review of your CI/CD and dependency management security.",
+  "articles": [
+    {
+      "id": "319bafb516c229f7",
+      "title": "Drupal Issues Critical Site\u2011Takeover Fixes for Two Actively Exploited Core Flaws",
+      "summary": "Drupal disclosed two critical core vulnerabilities\u2014CVE\u20112026\u2011136716 (improper condition checks) and CVE\u20112026\u2011132165 \u201cFail2Install\u201d (remote code execution via install.php)\u2014both confirmed in the wild. Exploitation allows unauthenticated attackers to bypass installer checks, create admin accounts, and take over sites still exposing install.php after prior patches.",
+      "impact": "Security teams must assume any Drupal site that retained an accessible installer after the earlier Fix2Install patch is at immediate risk of full compromise.",
+      "action": "Update all Drupal installations to the latest patched releases (10.6.23, 11.3.23, 11.4.14) and run update.php to secure the installer.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+      "publishedDate": "2026-11-25T16:53:26+05:30",
+      "cve_ids": [
+        "CVE-2026-136716",
+        "CVE-2026-132165"
+      ],
+      "affected_systems": [
+        "Drupal 10.6.x",
+        "Drupal 11.3.x",
+        "Drupal 11.4.x",
+        "Drupal 11.0.x\u201311.2.x (EOL)",
+        "Drupal 10.5.x and below (EOL)"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "9064d3864e250d50",
+      "title": "Unauthenticated Remote Code Execution in Cacti Core 1.2.31 via Guest Account",
+      "summary": "A zero\u2011day flaw in Cacti Core 1.2.31 allows an attacker to gain RCE with just four unauthenticated HTTP requests by abusing the default guest account to inject arbitrary SQL and trigger PHP popen() execution.",
+      "impact": "Security teams with Cacti deployments that have the guest account enabled face immediate risk of full server compromise without any credentials.",
+      "action": "Disable the guest account or upgrade to a patched version as soon as it becomes available and audit for signs of exploitation.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+      "publishedDate": "2026-11-27T11:18:20+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Cacti Core 1.2.31 (guest account enabled)"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "2da724996ccb9ddb",
+      "title": "Critical ScreenConnect Vulnerability CVE-2026-84869 Exploited to Hijack MSP Workstations",
+      "summary": "Attackers are actively exploiting CVE-2026-84869, a critical CVSS 9.9 vulnerability in ConnectWise ScreenConnect. The flaw allows guest users to execute arbitrary payloads on technician workstations. Attackers use automated batch scripts to deploy malicious MSI installers, establish unauthorized remote access, and exfiltrate data. Over 688,000 exploit attempts have been observed targeting MSP infrastructure since late October 2026.",
+      "impact": "Successful exploitation grants attackers full remote control over technician workstations, potentially compromising the entire downstream client network managed by the MSP.",
+      "action": "Ensure all ScreenConnect instances are updated to the latest patched version immediately and audit logs for unauthorized file execution or unexpected guest session activity.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
+      "publishedDate": "2026-11-23T18:11:04+05:30",
+      "cve_ids": [
+        "CVE-2026-84869"
+      ],
+      "affected_systems": [
+        "ConnectWise ScreenConnect"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "552b60cb29a0722a",
+      "title": "CISA Adds Multiple Critical Flaws to KEV Catalog as Exploits Target Mitel, VMware, Apache, Cisco, and SAP Products",
+      "summary": "CISA placed ten vulnerabilities in its Known Exploited Vulnerabilities list, including five Mitel MiCollab flaws, a 9.8\u2011score VMware vCenter authentication bypass (CVE\u20112026\u2011123903) exploited by the Armory Castle group, and critical issues in Apache Roller, Cisco Expressway, and SAP NetWeaver. Patches are available for all but mitigation is required for unpatched deployments.",
+      "impact": "Security teams must assume active exploitation of these flaws and treat any exposed Mitel AWV components, VMware vCenter services, Apache Roller, Cisco Expressway, and SAP NetWeaver portals as compromised until patched.",
+      "action": "Apply the vendor\u2011supplied patches immediately and block external access to vulnerable services where updates cannot be deployed.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
+      "publishedDate": "2026-11-21T14:19:13+05:30",
+      "cve_ids": [
+        "CVE-2026-133275",
+        "CVE-2026-123903",
+        "CVE-2026-129448"
+      ],
+      "affected_systems": [
+        "Mitel MiCollab (Audio, Web and Video Conferencing component, versions \u226410.3)",
+        "VMware vCenter, ESX, Workstation, Fusion, Avi Load Balancer (various versions)",
+        "Apache Roller",
+        "Cisco Expressway Series",
+        "SAP NetWeaver Enterprise Portal"
+      ],
+      "threat_actor": "Armory Castle (suspected China\u2011nexus espionage group)",
+      "tier": 1
+    },
+    {
+      "id": "27873297949c895b",
+      "title": "Active Exploitation Targets Critical GeoServer Flaws for Unauthenticated RCE",
+      "summary": "Threat actors are actively exploiting two security flaws in GeoServer: CVE-2026-120705 and CVE-2026-129243. Adversaries chain an unauthenticated arbitrary file read in the Web Feature Service with an authorization bypass in OWS operations to retrieve stored credentials, access internal services, and achieve remote code execution.",
+      "impact": "Vulnerable internet-facing instances risk complete host takeover and unauthorized access to internal network services.",
+      "action": "Upgrade GeoServer to versions 3.0.2, 2.28.6, or 2.27.7 immediately and inspect logs for unauthorized stored query creation.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+      "publishedDate": "2026-11-25T18:18:54+05:30",
+      "cve_ids": [
+        "CVE-2026-120705",
+        "CVE-2026-129243"
+      ],
+      "affected_systems": [
+        "GeoServer",
+        "GeoTools"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "f30f7b2280e93ffe",
+      "title": "Malicious NuGet Packages Embedded in Fake .NET Job Assessments Deliver Malware to Developers",
+      "summary": "Thirteen poisoned NuGet packages masquerading as WinUI 3 and WPF button controls were uploaded to the public NuGet gallery and used in a counterfeit take\u2011home .NET job assessment, where building or running the code triggers DLL sideloading via osk.",
+      "impact": "The campaign gives threat actors persistent footholds on Windows development machines, enabling credential theft, lateral movement, and further compromise of corporate networks.",
+      "action": "Security teams must purge the listed packages from internal feeds, enforce strict validation of third\u2011party NuGet sources, and scan build environments for unauthorized binaries.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html"
+        },
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
+      "publishedDate": "2026-11-25T15:48:04+00:00",
+      "cve_ids": [],
+      "affected_systems": [],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "0574110d7d17666e",
+      "title": "PolinRider Campaign Compromises 7,600+ GitHub Repos with Python Loader",
+      "summary": "North Korean\u2011linked PolinRider actors have injected malicious Python loaders into over 7,600 GitHub repositories, targeting real developer accounts and using Ethereum transaction data to fetch JavaScript C2 code that launches a Node.js interactive shell.",
+      "impact": "Supply\u2011chain risk spikes as any clone or fork of the poisoned projects can automatically execute the loader, potentially compromising developer workstations and downstream environments.",
+      "action": "Security teams must audit all recently cloned or forked Python projects, scan for unauthorized utils or conftest.py files, and enforce strict code\u2011review and signing policies for third\u2011party code.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+      "publishedDate": "2026-11-26T20:43:41+05:30",
+      "cve_ids": [],
+      "affected_systems": [],
+      "threat_actor": "PolinRider (North Korean threat actors)",
+      "tier": 2
+    },
+    {
+      "id": "c4aa0fb847865c57",
+      "title": "Hex.pm Package Registry Compromised via Longstanding RCE Flaw",
+      "summary": "Attackers exploited a CVSS 10.0 RCE vulnerability present in Hex.pm since 2016 to gain command execution on six production servers. While maintainers patched the flaw within 15 minutes, the breach potentially exposed sensitive account data, including email addresses, password hashes,...",
+      "impact": "The compromise of a critical language registry threatens the integrity of the software supply chain for Elixir and Erlang ecosystems. Security teams must account for potential credential harvesting and the risk of downstream phishing attacks targeting developers.",
+      "action": "All Hex.pm users must reset their passwords, reconfigure two-factor authentication, and re-authenticate their clients using mix or rebar3.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+      "publishedDate": "2026-11-25T14:36:59+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Hex.pm"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "88d6d55f0b06ce11",
+      "title": "SHA Pinning Is Not Enough: GitHub Actions Supply Chain Risks",
+      "summary": "SHA pinning fails to guarantee code provenance in GitHub Actions, as attackers leverage repository forks to inject malicious code under the guise of official tools.",
+      "impact": "Security teams relying solely on SHA pinning are vulnerable to supply chain attacks because pinning verifies immutability but fails to validate the original author or source repository. This gap allows malicious forks to masquerade as trusted upstream actions.",
+      "action": "Implement rigorous provenance validation and audit runtime dependencies beyond simple SHA pinning to ensure code originates from verified project maintainers.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
+      "publishedDate": "2026-11-24T18:12:09+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "GitHub Actions",
+        "Trivy",
+        "actions-cool/issues-helper"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "da78c9293f40e55b",
+      "title": "WordPress Removes Six Backdoored WP Connect Plugins Following Supply Chain Attack",
+      "summary": "WordPress removed six WP Connect plugins after a developer account compromise introduced a backdoor (CVE-2026-135202) enabling arbitrary code execution. The malicious code, detected before official release, allowed attackers to execute shell commands, exfiltrate database contents, and plant webshells via a...",
+      "impact": "The compromise grants attackers full control over affected WordPress instances, including the ability to steal credentials and manipulate site files. This represents a critical supply chain risk for any environment relying on third-party plugin updates.",
+      "action": "Immediately audit environments for the affected plugins and remove them, as they are no longer supported or secure.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
+      "publishedDate": "2026-11-25T11:51:12+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Air WP Sync \u2013 Airtable to WordPress",
+        "WP Sync for Notion \u2013 Notion to WordPress",
+        "Add-on Brevo for Gravity Forms",
+        "Add-On for Contact Form 7 to Airtable",
+        "Add-On for Contact Form 7 to Notion",
+        "Orders Sync to Airtable for WooCommerce"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "5e5b0d3bb248d414",
+      "title": "1Password Breach Exposes Customer Metadata and Source Code via Compromised GitHub Account",
+      "summary": "A threat actor accessed an employee's corporate GitHub account on November 19, 2026, stole 1Password source code, and extracted limited customer data\u2014including names, email addresses, account IDs, public keys, SRP...",
+      "impact": "Security teams must treat the exposed metadata as a credential\u2011reconnaissance risk and assume the attacker could craft targeted phishing or token\u2011reuse attacks against affected users.",
+      "action": "Immediately rotate all invitation, provisioning, and recovery tokens, enforce multi\u2011factor authentication on all GitHub and CI/CD integrations, and audit for malicious code in backend services.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+      "publishedDate": "2026-11-26T16:27:25+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "1Password backend services",
+        "1Password corporate GitHub account"
+      ],
+      "threat_actor": null,
+      "tier": 3
+    },
+    {
+      "id": "b72d4a699599c9ac",
+      "title": "FinCEN Takes Systems Offline Following Unauthorized Intrusion",
+      "summary": "The U.S. Treasury\u2019s Financial Crimes Enforcement Network (FinCEN) suffered unauthorized access to a subset of its systems, forcing a precautionary shutdown of several services.",
+      "impact": "The breach disrupts critical anti-money laundering reporting channels and automated batch filing processes for financial institutions. Security teams must account for potential data exposure within the affected FinCEN systems and adjust compliance workflows to accommodate the extended filing window.",
+      "action": "Monitor FinCEN service alerts and utilize the Financial Institutions Hotline (1-866-556-3974) for urgent suspicious activity reporting until automated systems are fully restored.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
+      "publishedDate": "2026-11-25T18:00:08+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Secure Direct Transfer Mode (SDTM)",
+        "FinCEN BSA E-Filing"
+      ],
+      "threat_actor": null,
+      "tier": 3
+    }
+  ]
+}
