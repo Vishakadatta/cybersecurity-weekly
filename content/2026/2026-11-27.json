@@ -2,10 +2,28 @@
   "edition": "2026-11-27",
   "year": "2026",
   "editionLabel": "Nov 20 \u2013 27, 2026",
-  "generatedAt": "2026-12-01T00:45:13.982237+00:00",
-  "subjectLine": "Critical Exploits in Drupal, Cacti, and ScreenConnect; Supply Chain Attacks Target Developers",
+  "generatedAt": "2026-12-01T06:01:47.813297+00:00",
+  "subjectLine": "BREAKING: Hackers Exploit Rejetto HFS to Target Check Point Servers as + More Inside",
   "weekIntro": "This week, we are tracking a surge in critical unauthenticated RCE vulnerabilities across widely used infrastructure tools like Drupal, Cacti, and ScreenConnect. Furthermore, threat actors are aggressively targeting the software supply chain through poisoned NuGet packages and compromised GitHub accounts, necessitating an immediate review of your CI/CD and dependency management security.",
   "articles": [
+    {
+      "id": "5ece0a54bb2e2a81",
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "tier": 2,
+      "publishedDate": "2026-11-30T17:53:02+05:30"
+    },
+    {
+      "id": "f8ae97dd429d302f",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added two security flaws affecting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, and attackers are already leveraging the HFS flaw to compromise Check Point servers.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "tier": 1,
+      "publishedDate": "2026-12-01T10:40:24+05:30"
+    },
     {
       "id": "319bafb516c229f7",
       "title": "Drupal Issues Critical Site\u2011Takeover Fixes for Two Actively Exploited Core Flaws",
