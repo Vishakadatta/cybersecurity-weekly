@@ -3080,5 +3080,174 @@
     "publishedDate": "2026-11-30T16:00:00+00:00",
     "scrapedAt": "2026-12-05T04:40:14.855448+00:00",
     "cve_ids_scraped": []
+  },
+  {
+    "id": "5c77d82f12d5ea51",
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "summary_raw": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.\n\n\"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "publishedDate": "2026-12-05T23:42:30+05:30",
+    "scrapedAt": "2026-12-05T22:06:49.005524+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "3ccc371bffd4038a",
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "summary_raw": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "publishedDate": "2026-12-05T22:58:53+05:30",
+    "scrapedAt": "2026-12-05T22:06:49.005599+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "c35a2012f81e6001",
+    "title": "The State of Cybersecurity in the Age of AI",
+    "summary_raw": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "publishedDate": "2026-12-05T16:46:48+05:30",
+    "scrapedAt": "2026-12-05T22:06:49.005703+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "c73bbbf48813a4cb",
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "summary_raw": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\n\nThe vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -\n\n\n  CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "publishedDate": "2026-12-05T16:34:59+05:30",
+    "scrapedAt": "2026-12-05T22:06:49.005750+00:00",
+    "cve_ids_scraped": [
+      "CVE-2026-58072"
+    ]
+  },
+  {
+    "id": "7f0a00258ceb5ee5",
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "summary_raw": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.\n\nThe spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "publishedDate": "2026-12-05T11:25:22+05:30",
+    "scrapedAt": "2026-12-05T22:06:49.005799+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "161b9f91c0fec8d8",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "summary_raw": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-80325 (CVSS score: 9.3)",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "publishedDate": "2026-12-05T11:21:09+05:30",
+    "scrapedAt": "2026-12-05T22:06:49.005851+00:00",
+    "cve_ids_scraped": [
+      "CVE-2026-80325"
+    ]
+  },
+  {
+    "id": "d82a403de19bd83f",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "summary_raw": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "publishedDate": "2026-12-05T15:33:30-05:00",
+    "scrapedAt": "2026-12-05T22:06:50.088888+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "58f33c5158d0277e",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "summary_raw": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "publishedDate": "2026-12-05T14:29:11-05:00",
+    "scrapedAt": "2026-12-05T22:06:50.088953+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "2f1e07f4ee29d656",
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "summary_raw": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "publishedDate": "2026-12-05T10:05:15-05:00",
+    "scrapedAt": "2026-12-05T22:06:50.089006+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "59e0e37d0414d79f",
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "summary_raw": "[...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "publishedDate": "2026-12-05T09:10:19-05:00",
+    "scrapedAt": "2026-12-05T22:06:50.089052+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "298b72143006360a",
+    "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+    "summary_raw": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+    "source": "Dark Reading",
+    "source_kind": "journalism",
+    "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+    "publishedDate": "2026-12-04T18:59:17+00:00",
+    "scrapedAt": "2026-12-05T22:06:51.601893+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "fcb380240d181ee9",
+    "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+    "summary_raw": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+    "source": "Dark Reading",
+    "source_kind": "journalism",
+    "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+    "publishedDate": "2026-12-04T18:15:04+00:00",
+    "scrapedAt": "2026-12-05T22:06:51.601940+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "f7f17c0a9bfe0c9e",
+    "title": "RHSA-2026:109167: Critical: kernel security, bug fix, and enhancement update",
+    "summary_raw": "An update for kernel is now available for Red Hat Enterprise Linux 10.0 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "source": "Red Hat Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://access.redhat.com/errata/RHSA-2026:109167",
+    "publishedDate": "2026-12-05T20:26:11+00:00",
+    "scrapedAt": "2026-12-05T22:07:08.625901+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "217e038c0a6d5093",
+    "title": "RHSA-2026:109165: Critical: kernel security, bug fix, and enhancement update",
+    "summary_raw": "An update for kernel is now available for Red Hat Enterprise Linux 10.2 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "source": "Red Hat Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://access.redhat.com/errata/RHSA-2026:109165",
+    "publishedDate": "2026-12-05T17:29:25+00:00",
+    "scrapedAt": "2026-12-05T22:07:08.625970+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "3811031ffb2f4f1e",
+    "title": "RHSA-2026:109164: Critical: kernel security, bug fix, and enhancement update",
+    "summary_raw": "An update for kernel is now available for Red Hat Enterprise Linux 10.\n\nRed Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "source": "Red Hat Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://access.redhat.com/errata/RHSA-2026:109164",
+    "publishedDate": "2026-12-05T17:18:00+00:00",
+    "scrapedAt": "2026-12-05T22:07:08.626021+00:00",
+    "cve_ids_scraped": []
   }
 ]
