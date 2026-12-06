@@ -3249,5 +3249,159 @@
     "publishedDate": "2026-12-05T17:18:00+00:00",
     "scrapedAt": "2026-12-05T22:07:08.626021+00:00",
     "cve_ids_scraped": []
+  },
+  {
+    "id": "674808351629a9f0",
+    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+    "summary_raw": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "publishedDate": "2026-12-06T16:27:55-05:00",
+    "scrapedAt": "2026-12-06T22:15:38.808474+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "af75c21e0ebf65af",
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "summary_raw": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "publishedDate": "2026-12-06T16:01:30-05:00",
+    "scrapedAt": "2026-12-06T22:15:38.808574+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "0b5574bdcccb3625",
+    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+    "summary_raw": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing\u00a0service disruptions for customers over the past several days. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    "publishedDate": "2026-12-06T13:36:49-05:00",
+    "scrapedAt": "2026-12-06T22:15:38.808660+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "94f3bf2a7f05b04e",
+    "title": "FBI urges automated defenses against AI-powered cyberattacks",
+    "summary_raw": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "publishedDate": "2026-12-06T12:23:14-05:00",
+    "scrapedAt": "2026-12-06T22:15:38.808742+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "e0730224fe35111a",
+    "title": "Monash IVF data breach exposes fertility, patient data",
+    "summary_raw": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "publishedDate": "2026-12-06T10:13:25-05:00",
+    "scrapedAt": "2026-12-06T22:15:38.808819+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "dbaedacd105c9553",
+    "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+    "summary_raw": "A new major Wireshark version was released: version 5.&#xd;",
+    "source": "SANS Internet Storm Center",
+    "source_kind": "journalism",
+    "url": "https://isc.sans.edu/diary/rss/33578",
+    "publishedDate": "2026-12-06T21:21:01+00:00",
+    "scrapedAt": "2026-12-06T22:15:53.433651+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "da389c4ec834392f",
+    "title": "DSA-6687-1 corosync-qdevice - security update",
+    "summary_raw": "<a href=\"https://security-tracker.debian.org/tracker/DSA-6687-1\">https://security-tracker.debian.org/tracker/DSA-6687-1</a>",
+    "source": "Debian Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://lists.debian.org/debian-security-announce/2026/msg00609.html",
+    "publishedDate": "2026-12-06T00:00:00+00:00",
+    "scrapedAt": "2026-12-06T22:16:26.210628+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "2150ddacfc7f8c1e",
+    "title": "DSA-6686-1 prosody - security update",
+    "summary_raw": "<a href=\"https://security-tracker.debian.org/tracker/DSA-6686-1\">https://security-tracker.debian.org/tracker/DSA-6686-1</a>",
+    "source": "Debian Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://lists.debian.org/debian-security-announce/2026/msg00608.html",
+    "publishedDate": "2026-12-06T00:00:00+00:00",
+    "scrapedAt": "2026-12-06T22:16:26.210685+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "5fc08f4b8ad34445",
+    "title": "DSA-6685-1 libde265 - security update",
+    "summary_raw": "<a href=\"https://security-tracker.debian.org/tracker/DSA-6685-1\">https://security-tracker.debian.org/tracker/DSA-6685-1</a>",
+    "source": "Debian Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://lists.debian.org/debian-security-announce/2026/msg00607.html",
+    "publishedDate": "2026-12-06T00:00:00+00:00",
+    "scrapedAt": "2026-12-06T22:16:26.210727+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "a658fe1a180c2312",
+    "title": "DSA-6684-1 ffmpeg - security update",
+    "summary_raw": "<a href=\"https://security-tracker.debian.org/tracker/DSA-6684-1\">https://security-tracker.debian.org/tracker/DSA-6684-1</a>",
+    "source": "Debian Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://lists.debian.org/debian-security-announce/2026/msg00606.html",
+    "publishedDate": "2026-12-05T00:00:00+00:00",
+    "scrapedAt": "2026-12-06T22:16:26.210764+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "0591c01b6e18cfba",
+    "title": "RHSA-2026:109177: Critical: kernel security update",
+    "summary_raw": "An update for kernel is now available for Red Hat Enterprise Linux 9.6 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "source": "Red Hat Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://access.redhat.com/errata/RHSA-2026:109177",
+    "publishedDate": "2026-12-06T04:41:23+00:00",
+    "scrapedAt": "2026-12-06T22:16:27.374060+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "5e7ad34f9a0dfd18",
+    "title": "RHSA-2026:109179: Critical: kernel security update",
+    "summary_raw": "An update for kernel is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions.\n\nRed Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "source": "Red Hat Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://access.redhat.com/errata/RHSA-2026:109179",
+    "publishedDate": "2026-12-06T03:30:09+00:00",
+    "scrapedAt": "2026-12-06T22:16:27.374172+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "a3491ac97d17fada",
+    "title": "RHSA-2026:109178: Critical: kernel-rt security update",
+    "summary_raw": "An update for kernel-rt is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions.\n\nRed Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "source": "Red Hat Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://access.redhat.com/errata/RHSA-2026:109178",
+    "publishedDate": "2026-12-06T03:01:09+00:00",
+    "scrapedAt": "2026-12-06T22:16:27.374259+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "7927ad4150d99a0d",
+    "title": "Five more stable kernel updates",
+    "summary_raw": "The\n<a href=\"https://lwn.net/Articles/1111655/\">7.3.8</a>,\n<a href=\"https://lwn.net/Articles/1111656/\">6.18.67</a>,\n<a href=\"https://lwn.net/Articles/1111657/\">6.12.121</a>,\n<a href=\"https://lwn.net/Articles/1111658/\">6.6.164</a>, and\n<a href=\"https://lwn.net/Articles/1111659/\">6.1.194</a>\nstable kernel updates have been released; each contains another large set\nof important fixes.",
+    "source": "LWN.net",
+    "source_kind": "journalism",
+    "url": "https://lwn.net/Articles/1111654/",
+    "publishedDate": "2026-12-06T15:09:49+00:00",
+    "scrapedAt": "2026-12-06T22:16:28.493071+00:00",
+    "cve_ids_scraped": []
   }
 ]
