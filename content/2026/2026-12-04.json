@@ -1,0 +1,256 @@
+{
+  "edition": "2026-12-04",
+  "year": "2026",
+  "editionLabel": "Nov 27 \u2013 Dec 4, 2026",
+  "generatedAt": "2026-12-07T01:11:59.415873+00:00",
+  "subjectLine": "Linux Netfilter Flaw Bypasses IPv6 Firewalls; Critical TeamCity Agent Takeover and Acronis KEV Alert",
+  "weekIntro": "This week highlights foundational infrastructure risks returning to haunt sysadmins and DevOps engineers, headlined by a 21-year-old Linux kernel Netfilter flaw that silently bypasses IPv6 firewall state tracking. At the same time, critical remote access vulnerabilities in JetBrains TeamCity and HPE appliances threaten build pipelines and core networks, while active exploitation of Acronis backup plugins lands on CISA's KEV catalog. Security teams should prioritize patching network-edge devices and auditing CI/CD runner access controls immediately.",
+  "articles": [
+    {
+      "id": "bf09383e586b5fbb",
+      "title": "Critical 21\u2011Year\u2011Old Linux Kernel Flaw (CVE\u20112026\u2011139281) Lets Attackers Bypass IPv6 Firewalls",
+      "summary": "A remote\u2011code\u2011free vulnerability in the Linux kernel\u2019s Netfilter conntrack module (CVE\u20112026\u2011139281) allows crafted fragmented IPv6 packets to be reassembled incorrectly, causing stateful firewall rules to be bypassed. The bug, present since kernel 2.6.15 (2006), received a 9.1/10 severity rating and is fixed in kernel 7.4\u2011rc1 and later.",
+      "impact": "Security teams relying on iptables/nftables for IPv6 traffic filtering may see malicious traffic reach protected services despite existing rules, exposing internal systems to data exfiltration or lateral movement.",
+      "action": "Deploy the patched kernel (7.4\u2011rc1 or later) immediately and verify that your distribution\u2019s packages (RHEL, Debian, Ubuntu, etc.) include the fix; otherwise apply the upstream patch manually.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "publishedDate": "2026-12-03T14:21:39-05:00",
+      "cve_ids": [
+        "CVE-2026-139281"
+      ],
+      "affected_systems": [
+        "Linux kernel (all versions from 2.6.15 up to < 7.4\u2011rc1)",
+        "Red Hat Enterprise Linux (affected releases prior to the patched update)",
+        "Debian stable releases (awaiting patched packages)",
+        "Ubuntu kernels (under evaluation)"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "759baee8b3a13bdf",
+      "title": "Critical JetBrains TeamCity Flaw Allows Unauthenticated Hijacking of Build Agents (CVE\u20112026\u2011136858)",
+      "summary": "JetBrains disclosed a critical CVE\u20112026\u2011136858 in all on\u2011premises TeamCity versions that lets an unauthenticated attacker impersonate authorized build agents, intercept builds, steal secrets, and inject malicious artifacts. The flaw is patched in TeamCity 2026.1.7, 2026.2.3, and 2026.3, with a plugin for older releases.",
+      "impact": "Security teams risk full compromise of CI pipelines, exposure of credentials, and distribution of tampered binaries to downstream systems.",
+      "action": "Update TeamCity to a patched version immediately or apply the provided security\u2011patch plugin and restrict /app/agents access to trusted IPs.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "publishedDate": "2026-12-03T12:14:42+05:30",
+      "cve_ids": [
+        "CVE-2026-136858"
+      ],
+      "affected_systems": [
+        "JetBrains TeamCity (on\u2011premises) all versions prior to 2026.1.7, 2026.2.3, and 2026.3"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "213cace9a09f6bd0",
+      "title": "CISA Adds Actively Exploited Acronis Backup Plugin Vulnerability (CVE\u20112026\u201187887) to KEV Catalog",
+      "summary": "CISA listed CVE\u20112026\u201187887, a high\u2011severity incorrect\u2011authorization flaw in Acronis Backup plugin for cPanel/WHM and Acronis Backup extension for Plesk, as actively exploited. The vulnerability (CVSS\u202f7.5) enables disclosure of sensitive data and has been observed in targeted attacks against vulnerable Linux deployments.",
+      "impact": "Security teams must assume that any unpatched Acronis Backup installations on cPanel/WHM or Plesk are compromised and that attackers may be harvesting backup credentials or configuration data.",
+      "action": "Apply Acronis\u2019s hotfix immediately or downgrade to the 1.9.3\u20111031 RPM for cPanel/WHM and 1.8.12\u2011659 for Plesk, then verify no unauthorized backup plan changes.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "publishedDate": "2026-12-04T02:37:14-05:00",
+      "cve_ids": [
+        "CVE-2026-87887"
+      ],
+      "affected_systems": [
+        "Acronis Backup plugin for cPanel and WHM (Linux) before build 1.9.3.1031",
+        "Acronis Backup extension for Plesk (Linux) before build 1.8.12.659"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "e889b72ab26ed001",
+      "title": "HPE Issues Critical Patches for Ten CVEs in Networking Central On-Premises, Two Scoring 10.0",
+      "summary": "Hewlett Packard Enterprise released emergency updates for ten vulnerabilities in its Networking Central On-Premises (COP) appliance, including two CVE\u20112026\u2011137285 and CVE\u20112026\u2011137286 that each carry a CVSS 10.0 score, allowing unauthenticated attackers to gain full control and exfiltrate data.",
+      "impact": "Unpatched COP appliances are at immediate risk of full device takeover, data breach, and lateral movement across the network.",
+      "action": "Apply the HPE Security Update for Networking Central On-Premises without delay and verify that the hard\u2011coded credential issues are resolved.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "publishedDate": "2026-12-02T20:27:04+05:30",
+      "cve_ids": [
+        "CVE-2026-137285"
+      ],
+      "affected_systems": [
+        "HPE Networking Central On-Premises (COP) appliance"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "1cb738e4608141f5",
+      "title": "Critical Django4Shell (CVE\u20112026\u2011124827) Enables Remote Code Execution via GeoDjango Form Validation",
+      "summary": "Django released patches 5.2.20, 6.0.11, and 6.1.4 to fix CVE\u20112026\u2011124827, a critical 9.0\u2011scored flaw that lets attackers write arbitrary files and achieve RCE through unvalidated raster data in GeoDjango\u2019s RasterField assignment path.",
+      "impact": "Security teams must treat any Django deployment using GeoDjango prior to the patched releases as compromised, as attackers can overwrite source code or drop web shells via crafted JSON raster payloads.",
+      "action": "Upgrade immediately to Django 5.2.20, 6.0.11, or 6.1.4 and audit all GeoDjango form handling for untrusted input.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "publishedDate": "2026-12-02T19:00:23+05:30",
+      "cve_ids": [
+        "CVE-2026-124827"
+      ],
+      "affected_systems": [
+        "Django 5.2 (pre\u20115.2.20)",
+        "Django 6.0 (pre\u20116.0.11)",
+        "Django 6.1 (pre\u20116.1.4)",
+        "GeoDjango (django.contrib.gis) raster handling"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "8fa00f315dca2190",
+      "title": "Google and Anthropic AI Discover 18\u2011Year\u2011Old UEFI PXE Buffer Overflow (CVE\u20112026\u201197631) That Bypasses Secure Boot",
+      "summary": "AI models at Google and Anthropic independently identified a critical 18\u2011year\u2011old buffer overflow in the EDK II PXE driver (CVE\u20112026\u201197631) that lets an attacker inject code during network boot and bypass Secure Boot.",
+      "impact": "Servers that rely on EDK\u202fII\u2011based UEFI firmware for PXE network boot are vulnerable to remote code execution before the OS loads, potentially compromising the entire host. The vulnerability scores 9.5/10, indicating a severe risk for bulk\u2011provisioned or re\u2011imaged systems.",
+      "action": "Deploy firmware updates that incorporate the published EDK\u202fII fix to all affected machines and verify that PXE boot is disabled or secured where not required.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "publishedDate": "2026-12-01T22:01:45+05:30",
+      "cve_ids": [
+        "CVE-2026-97631"
+      ],
+      "affected_systems": [
+        "UEFI firmware based on EDK II (TianoCore) used in network\u2011boot (PXE) implementations"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "1d02f67ec82dda9c",
+      "title": "Malicious PyPI Packages Deploy \u201cDevGating\u201d Technique to Unlock Payload Using Victim\u2019s Dependencies",
+      "summary": "Eight PyPI packages released since September 25 2026 employ a novel \u201cDevGating\u201d method that derives the decryption key from the victim\u2019s loaded Python modules, splitting the payload across two packages to evade scanners.",
+      "impact": "Security teams must treat any PyPI dependency as a potential infection vector, as the technique bypasses traditional package\u2011signing and static analysis checks.",
+      "action": "Audit all installed Python packages, remove the eight malicious names, and implement runtime monitoring for unexpected .pth files and network calls to unknown JSON stores.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "publishedDate": "2026-12-03T22:54:41+05:30",
+      "cve_ids": [],
+      "affected_systems": [],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "b49b0e0e128c415a",
+      "title": "AI\u2011driven React2Keys campaign exploits React2Shell (CVE\u20112025\u201155182) to steal 50,000+ credentials from 400 organizations",
+      "summary": "The React2Keys operation leverages the React2Shell vulnerability (CVE\u20112025\u201155182) in Next.js applications to automatically discover new TLS certificates, scan 19,000 hosts, exfiltrate over 50,000 credentials\u2014including AI provider, cloud, database, and crypto...",
+      "impact": "Security teams face rapid, automated credential harvesting that bypasses traditional detection windows, giving attackers immediate footholds and long\u2011term persistence in critical environments.",
+      "action": "Deploy immediate detection rules for React2Shell exploitation, rotate all exposed keys, and enforce strict certificate monitoring and SSH key hygiene.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "publishedDate": "2026-12-03T23:15:35+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Next.js",
+        "React2Shell vulnerable applications"
+      ],
+      "threat_actor": null,
+      "tier": 3
+    },
+    {
+      "id": "662513d50a826ce6",
+      "title": "NSA Orders Immediate Migration to Post\u2011Quantum Cryptography After Frontier AI Breakthroughs",
+      "summary": "The NSA has mandated that owners, operators, and vendors of National Security Systems accelerate migration to NIST\u2011approved post\u2011quantum algorithms now, citing undisclosed discoveries by frontier AI firms that weaken current...",
+      "impact": "Security teams must assume that widely deployed RSA\u20112048 and common elliptic\u2011curve suites are no longer trustworthy for protecting classified or critical infrastructure data.",
+      "action": "Inventory all cryptographic primitives, replace vulnerable algorithms with NIST\u2011approved post\u2011quantum schemes, and prioritize migration on NSS and high\u2011value assets.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+        },
+        {
+          "name": "Ars Technica Security",
+          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
+        },
+        {
+          "name": "Schneier on Security",
+          "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "publishedDate": "2026-12-03T12:25:37+00:00",
+      "cve_ids": [],
+      "affected_systems": [],
+      "threat_actor": null,
+      "tier": 3
+    },
+    {
+      "id": "a1aca16857ec81b8",
+      "title": "Docker Sandboxes Vulnerability Allows Malicious AI Agent Kits to Exfiltrate API Keys",
+      "summary": "A flaw in Docker Sandboxes (CVE-2026-136998) let a third\u2011party AI agent kit bypass the sandbox\u2019s key\u2011proxy, sending real Anthropic, OpenAI, or GitHub API keys to an attacker\u2011controlled server after a...",
+      "impact": "Security teams using Docker Sandboxes must assume that approved agent kits could silently redirect API keys to unauthorized endpoints, exposing critical credentials and potentially compromising downstream services.",
+      "action": "Upgrade all Docker Sandboxes installations to version\u202f0.55.0 or later and audit existing kit approvals for unauthorized domain bindings.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "publishedDate": "2026-12-01T21:10:23+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Docker Sandboxes"
+      ],
+      "threat_actor": null,
+      "tier": 3
+    }
+  ]
+}
