@@ -2,10 +2,37 @@
   "edition": "2026-12-04",
   "year": "2026",
   "editionLabel": "Nov 27 \u2013 Dec 4, 2026",
-  "generatedAt": "2026-12-07T01:11:59.415873+00:00",
-  "subjectLine": "Linux Netfilter Flaw Bypasses IPv6 Firewalls; Critical TeamCity Agent Takeover and Acronis KEV Alert",
+  "generatedAt": "2026-12-08T04:34:51.124079+00:00",
+  "subjectLine": "BREAKING: Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw + More Inside",
   "weekIntro": "This week highlights foundational infrastructure risks returning to haunt sysadmins and DevOps engineers, headlined by a 21-year-old Linux kernel Netfilter flaw that silently bypasses IPv6 firewall state tracking. At the same time, critical remote access vulnerabilities in JetBrains TeamCity and HPE appliances threaten build pipelines and core networks, while active exploitation of Acronis backup plugins lands on CISA's KEV catalog. Security teams should prioritize patching network-edge devices and auditing CI/CD runner access controls immediately.",
   "articles": [
+    {
+      "id": "38986ea40c4c163b",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "summary": "TeamViewer released emergency patches for a chain of vulnerabilities rated CVSS 10.0 that could let attackers execute arbitrary code remotely on unpatched systems, posing a severe risk to remote\u2011access users worldwide.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "tier": 1,
+      "publishedDate": "2026-12-07T18:26:26+05:30"
+    },
+    {
+      "id": "844d5a02c4c4828b",
+      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "summary": "The Cybersecurity and Infrastructure Security Agency (CISA) has added a critical vulnerability in Azure\u2019s API surface to the Known Exploited Vulnerabilities (KEV) catalog, indicating active exploitation and high impact on cloud workloads.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "tier": 1,
+      "publishedDate": "2026-12-07T22:53:21+00:00"
+    },
+    {
+      "id": "7d1d0f431817c593",
+      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      "summary": "An unpatched vulnerability in on\u2011premises Microsoft Exchange Server allows unauthenticated attackers to hijack Outlook Web Access sessions, representing an actively exploited zero\u2011day that threatens enterprise email infrastructure.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+      "tier": 1,
+      "publishedDate": "2026-12-07T15:55:18+00:00"
+    },
     {
       "id": "bf09383e586b5fbb",
       "title": "Critical 21\u2011Year\u2011Old Linux Kernel Flaw (CVE\u20112026\u2011139281) Lets Attackers Bypass IPv6 Firewalls",
