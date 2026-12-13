@@ -3563,5 +3563,49 @@
     "publishedDate": "2026-12-07T16:54:29+00:00",
     "scrapedAt": "2026-12-12T12:25:55.338740+00:00",
     "cve_ids_scraped": []
+  },
+  {
+    "id": "33205b2c90ccf9f7",
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "summary_raw": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "publishedDate": "2026-12-12T17:18:35+05:30",
+    "scrapedAt": "2026-12-13T05:47:44.646532+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "5c6824066ad9658c",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "summary_raw": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "publishedDate": "2026-12-12T12:50:56-05:00",
+    "scrapedAt": "2026-12-13T05:47:45.767527+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "ae974a2158d68d12",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "summary_raw": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "publishedDate": "2026-12-12T10:16:54-05:00",
+    "scrapedAt": "2026-12-13T05:47:45.767653+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "15777dabaecf73c1",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "summary_raw": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "publishedDate": "2026-12-12T09:10:19-05:00",
+    "scrapedAt": "2026-12-13T05:47:45.767841+00:00",
+    "cve_ids_scraped": []
   }
 ]

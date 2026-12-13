@@ -7,7 +7,7 @@
     "source_kind": "journalism",
     "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
     "publishedDate": "2026-12-11T13:07:34+00:00",
-    "scrapedAt": "2026-12-12T12:25:32.090081+00:00",
+    "scrapedAt": "2026-12-13T05:47:43.453334+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -18,7 +18,18 @@
     "source_kind": "journalism",
     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
     "publishedDate": "2026-12-09T00:42:14+00:00",
-    "scrapedAt": "2026-12-12T12:25:32.090173+00:00",
+    "scrapedAt": "2026-12-13T05:47:43.453483+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "33205b2c90ccf9f7",
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "summary_raw": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "publishedDate": "2026-12-12T17:18:35+05:30",
+    "scrapedAt": "2026-12-13T05:47:44.646532+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -29,7 +40,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
     "publishedDate": "2026-12-12T16:23:27+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.412897+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.646665+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -40,7 +51,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
     "publishedDate": "2026-12-12T15:40:06+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.412995+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.646861+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -51,7 +62,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
     "publishedDate": "2026-12-12T15:14:28+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413053+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.646996+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -62,7 +73,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
     "publishedDate": "2026-12-11T22:11:37+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413108+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.647108+00:00",
     "cve_ids_scraped": [
       "CVE-2026-140097"
     ]
@@ -75,7 +86,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
     "publishedDate": "2026-12-11T19:07:18+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413162+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.647266+00:00",
     "cve_ids_scraped": [
       "CVE-2026-145705"
     ]
@@ -88,7 +99,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
     "publishedDate": "2026-12-11T18:10:00+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413215+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.647381+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -99,7 +110,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
     "publishedDate": "2026-12-11T17:30:03+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413266+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.647488+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -110,7 +121,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
     "publishedDate": "2026-12-11T14:49:37+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413316+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.647594+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -121,7 +132,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
     "publishedDate": "2026-12-11T13:43:21+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413365+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.647710+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -132,7 +143,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
     "publishedDate": "2026-12-11T12:49:57+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413414+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.647823+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -143,7 +154,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
     "publishedDate": "2026-12-11T12:36:30+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413462+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.647928+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -154,7 +165,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
     "publishedDate": "2026-12-11T12:05:13+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413515+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.648034+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -165,7 +176,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
     "publishedDate": "2026-12-11T10:33:54+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413562+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.648155+00:00",
     "cve_ids_scraped": [
       "CVE-2026-105519"
     ]
@@ -178,7 +189,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
     "publishedDate": "2026-12-11T00:14:25+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413610+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.648271+00:00",
     "cve_ids_scraped": [
       "CVE-2026-147577"
     ]
@@ -191,7 +202,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
     "publishedDate": "2026-12-10T23:48:28+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413663+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.648381+00:00",
     "cve_ids_scraped": [
       "CVE-2026-0342"
     ]
@@ -204,7 +215,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
     "publishedDate": "2026-12-10T23:37:02+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413711+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.648491+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -215,7 +226,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
     "publishedDate": "2026-12-10T23:13:18+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413763+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.648597+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -226,7 +237,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
     "publishedDate": "2026-12-10T21:53:21+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413813+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.648700+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -237,7 +248,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
     "publishedDate": "2026-12-10T19:30:57+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413861+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.648804+00:00",
     "cve_ids_scraped": [
       "CVE-2026-142748"
     ]
@@ -250,7 +261,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
     "publishedDate": "2026-12-10T16:49:29+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413930+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.648909+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -261,7 +272,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
     "publishedDate": "2026-12-10T16:15:54+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.413978+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.649020+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -272,7 +283,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
     "publishedDate": "2026-12-10T12:57:01+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414026+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.649126+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -283,7 +294,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
     "publishedDate": "2026-12-10T12:11:22+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414072+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.649250+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -294,7 +305,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
     "publishedDate": "2026-12-10T11:55:53+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414117+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.649354+00:00",
     "cve_ids_scraped": [
       "CVE-2026-144435"
     ]
@@ -307,7 +318,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
     "publishedDate": "2026-12-10T11:50:08+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414167+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.649465+00:00",
     "cve_ids_scraped": [
       "CVE-2026-131530"
     ]
@@ -320,7 +331,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
     "publishedDate": "2026-12-09T22:58:54+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414214+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.649571+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -331,7 +342,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
     "publishedDate": "2026-12-09T20:24:01+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414260+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.649674+00:00",
     "cve_ids_scraped": [
       "CVE-2026-136270"
     ]
@@ -344,7 +355,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
     "publishedDate": "2026-12-09T19:57:04+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414307+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.649779+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -355,7 +366,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
     "publishedDate": "2026-12-09T18:10:00+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414354+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.649887+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -366,7 +377,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
     "publishedDate": "2026-12-09T17:00:00+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414401+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.649992+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -377,7 +388,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
     "publishedDate": "2026-12-09T16:56:24+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414448+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.650095+00:00",
     "cve_ids_scraped": [
       "CVE-2026-142748"
     ]
@@ -390,7 +401,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
     "publishedDate": "2026-12-09T16:37:42+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414494+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.650220+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -401,7 +412,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
     "publishedDate": "2026-12-09T12:34:21+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414539+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.650324+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -412,7 +423,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
     "publishedDate": "2026-12-09T12:12:54+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414584+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.650425+00:00",
     "cve_ids_scraped": [
       "CVE-2026-142748"
     ]
@@ -425,7 +436,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
     "publishedDate": "2026-12-09T11:52:36+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414629+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.650529+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -436,7 +447,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
     "publishedDate": "2026-12-09T11:52:09+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414673+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.650638+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -447,7 +458,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
     "publishedDate": "2026-12-09T10:22:38+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414718+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.650740+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -458,7 +469,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
     "publishedDate": "2026-12-08T22:11:03+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414776+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.650842+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -469,7 +480,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
     "publishedDate": "2026-12-08T19:01:48+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414825+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.650943+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -480,7 +491,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
     "publishedDate": "2026-12-08T18:20:20+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414885+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.651045+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -491,7 +502,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
     "publishedDate": "2026-12-08T17:09:46+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414931+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.651164+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -502,7 +513,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
     "publishedDate": "2026-12-08T16:50:18+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.414976+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.651270+00:00",
     "cve_ids_scraped": [
       "CVE-2026-143532"
     ]
@@ -515,7 +526,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
     "publishedDate": "2026-12-08T16:19:13+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.415022+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.651376+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -526,7 +537,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
     "publishedDate": "2026-12-08T14:18:17+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.415068+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.651478+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -537,7 +548,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
     "publishedDate": "2026-12-08T13:14:42+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.415113+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.651580+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -548,7 +559,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
     "publishedDate": "2026-12-08T11:40:57+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.415158+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.651681+00:00",
     "cve_ids_scraped": [
       "CVE-2026-145693"
     ]
@@ -561,7 +572,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
     "publishedDate": "2026-12-07T23:20:04+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.415203+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.651795+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -572,7 +583,7 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
     "publishedDate": "2026-12-07T21:42:42+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.415249+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.651897+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -583,21 +594,41 @@
     "source_kind": "journalism",
     "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
     "publishedDate": "2026-12-07T19:14:30+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.415294+00:00",
+    "scrapedAt": "2026-12-13T05:47:44.652005+00:00",
     "cve_ids_scraped": []
   },
   {
-    "id": "38986ea40c4c163b",
-    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-    "summary_raw": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\n\nThe vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.\n\n\"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-    "source": "The Hacker News",
+    "id": "5c6824066ad9658c",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "summary_raw": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+    "source": "BleepingComputer",
     "source_kind": "journalism",
-    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-    "publishedDate": "2026-12-07T18:26:26+05:30",
-    "scrapedAt": "2026-12-12T12:25:33.415338+00:00",
-    "cve_ids_scraped": [
-      "CVE-2026-125690"
-    ]
+    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "publishedDate": "2026-12-12T12:50:56-05:00",
+    "scrapedAt": "2026-12-13T05:47:45.767527+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "ae974a2158d68d12",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "summary_raw": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "publishedDate": "2026-12-12T10:16:54-05:00",
+    "scrapedAt": "2026-12-13T05:47:45.767653+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "15777dabaecf73c1",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "summary_raw": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "publishedDate": "2026-12-12T09:10:19-05:00",
+    "scrapedAt": "2026-12-13T05:47:45.767841+00:00",
+    "cve_ids_scraped": []
   },
   {
     "id": "1b26112c146fc375",
@@ -607,7 +638,7 @@
     "source_kind": "journalism",
     "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
     "publishedDate": "2026-12-11T15:16:48-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498038+00:00",
+    "scrapedAt": "2026-12-13T05:47:45.768042+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -618,7 +649,7 @@
     "source_kind": "journalism",
     "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
     "publishedDate": "2026-12-11T14:28:28-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498109+00:00",
+    "scrapedAt": "2026-12-13T05:47:45.768213+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -629,7 +660,7 @@
     "source_kind": "journalism",
     "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
     "publishedDate": "2026-12-11T13:20:25-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498164+00:00",
+    "scrapedAt": "2026-12-13T05:47:45.768329+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -640,7 +671,7 @@
     "source_kind": "journalism",
     "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
     "publishedDate": "2026-12-11T12:48:35-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498215+00:00",
+    "scrapedAt": "2026-12-13T05:47:45.768434+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -651,7 +682,7 @@
     "source_kind": "journalism",
     "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
     "publishedDate": "2026-12-11T12:30:58-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498269+00:00",
+    "scrapedAt": "2026-12-13T05:47:45.768539+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -662,7 +693,7 @@
     "source_kind": "journalism",
     "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
     "publishedDate": "2026-12-11T12:09:20-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498321+00:00",
+    "scrapedAt": "2026-12-13T05:47:45.768641+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -673,7 +704,7 @@
     "source_kind": "journalism",
     "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
     "publishedDate": "2026-12-11T10:01:11-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498370+00:00",
+    "scrapedAt": "2026-12-13T05:47:45.768744+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -684,7 +715,7 @@
     "source_kind": "journalism",
     "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
     "publishedDate": "2026-12-11T05:58:58-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498420+00:00",
+    "scrapedAt": "2026-12-13T05:47:45.768846+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -695,7 +726,7 @@
     "source_kind": "journalism",
     "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
     "publishedDate": "2026-12-11T04:34:17-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498468+00:00",
+    "scrapedAt": "2026-12-13T05:47:45.768947+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -706,7 +737,7 @@
     "source_kind": "journalism",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
     "publishedDate": "2026-12-11T03:23:15-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498517+00:00",
+    "scrapedAt": "2026-12-13T05:47:45.769048+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -717,7 +748,7 @@
     "source_kind": "journalism",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
     "publishedDate": "2026-12-11T02:04:46-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498564+00:00",
+    "scrapedAt": "2026-12-13T05:47:45.769168+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -728,40 +759,7 @@
     "source_kind": "journalism",
     "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
     "publishedDate": "2026-12-10T18:15:51-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498611+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "d9c92f87278d2306",
-    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-    "summary_raw": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-    "source": "BleepingComputer",
-    "source_kind": "journalism",
-    "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-    "publishedDate": "2026-12-10T17:37:40-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498658+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "34d4aebbbdc025dc",
-    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-    "summary_raw": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-    "source": "BleepingComputer",
-    "source_kind": "journalism",
-    "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-    "publishedDate": "2026-12-10T16:38:10-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498704+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "65410d09bff03b02",
-    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-    "summary_raw": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-    "source": "BleepingComputer",
-    "source_kind": "journalism",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-    "publishedDate": "2026-12-10T15:18:19-05:00",
-    "scrapedAt": "2026-12-12T12:25:34.498752+00:00",
+    "scrapedAt": "2026-12-13T05:47:45.769273+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -772,7 +770,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
     "publishedDate": "2026-12-11T21:13:30+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.946549+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.454313+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -783,7 +781,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
     "publishedDate": "2026-12-11T18:26:41+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.946615+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.454435+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -794,7 +792,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
     "publishedDate": "2026-12-11T18:24:17+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.946672+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.454544+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -805,7 +803,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
     "publishedDate": "2026-12-10T21:43:49+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.946722+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.454649+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -816,7 +814,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
     "publishedDate": "2026-12-10T20:38:29+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.946770+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.454752+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -827,7 +825,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
     "publishedDate": "2026-12-10T19:38:50+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.946816+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.454852+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -838,7 +836,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
     "publishedDate": "2026-12-10T16:33:02+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.946861+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.454952+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -849,7 +847,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
     "publishedDate": "2026-12-10T11:20:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.946915+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.455066+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -860,7 +858,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
     "publishedDate": "2026-12-09T22:52:05+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.946960+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.455229+00:00",
     "cve_ids_scraped": [
       "CVE-2026-142748"
     ]
@@ -873,7 +871,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
     "publishedDate": "2026-12-09T21:14:07+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947007+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.455338+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -884,7 +882,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
     "publishedDate": "2026-12-09T16:58:35+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947051+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.455438+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -895,7 +893,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
     "publishedDate": "2026-12-09T15:41:45+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947095+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.455535+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -906,7 +904,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
     "publishedDate": "2026-12-09T02:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947141+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.455632+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -917,7 +915,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
     "publishedDate": "2026-12-08T22:35:06+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947185+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.455727+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -928,7 +926,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
     "publishedDate": "2026-12-08T21:38:32+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947227+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.455824+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -939,7 +937,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
     "publishedDate": "2026-12-08T21:19:05+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947268+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.455920+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -950,7 +948,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
     "publishedDate": "2026-12-08T18:37:33+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947311+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.456016+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -961,7 +959,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
     "publishedDate": "2026-12-08T15:35:21+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947354+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.456110+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -972,7 +970,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
     "publishedDate": "2026-12-07T22:53:21+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947397+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.456228+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -983,7 +981,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
     "publishedDate": "2026-12-07T21:35:47+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947438+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.456325+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -994,7 +992,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
     "publishedDate": "2026-12-07T18:20:28+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947479+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.456419+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1005,73 +1003,7 @@
     "source_kind": "journalism",
     "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
     "publishedDate": "2026-12-07T15:55:18+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947522+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "5124b6785ac17cf0",
-    "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
-    "summary_raw": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
-    "source": "Dark Reading",
-    "source_kind": "journalism",
-    "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-    "publishedDate": "2026-12-04T20:39:25+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947590+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "298b72143006360a",
-    "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
-    "summary_raw": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
-    "source": "Dark Reading",
-    "source_kind": "journalism",
-    "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-    "publishedDate": "2026-12-04T18:59:17+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947631+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "fcb380240d181ee9",
-    "title": "A Security Skeptic's Guide to Frontier Model Speculation",
-    "summary_raw": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
-    "source": "Dark Reading",
-    "source_kind": "journalism",
-    "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-    "publishedDate": "2026-12-04T18:15:04+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947673+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "1a7c66caa54029a8",
-    "title": "November's Outages Are a Resilience Wake-up Call",
-    "summary_raw": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
-    "source": "Dark Reading",
-    "source_kind": "journalism",
-    "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-    "publishedDate": "2026-12-04T16:25:19+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947716+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "ff7299a6206c7f6c",
-    "title": "Who's Responsible for the AI Agents Running in Your Network?",
-    "summary_raw": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
-    "source": "Dark Reading",
-    "source_kind": "journalism",
-    "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
-    "publishedDate": "2026-12-04T15:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947757+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "90b4682e71474227",
-    "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-    "summary_raw": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
-    "source": "Dark Reading",
-    "source_kind": "journalism",
-    "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-    "publishedDate": "2026-12-04T14:14:58+00:00",
-    "scrapedAt": "2026-12-12T12:25:35.947799+00:00",
+    "scrapedAt": "2026-12-13T05:47:47.456512+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1082,7 +1014,7 @@
     "source_kind": "journalism",
     "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
     "publishedDate": "2026-12-11T21:21:37+00:00",
-    "scrapedAt": "2026-12-12T12:25:38.141485+00:00",
+    "scrapedAt": "2026-12-13T05:47:49.693612+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1093,7 +1025,7 @@
     "source_kind": "journalism",
     "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
     "publishedDate": "2026-12-10T21:02:53+00:00",
-    "scrapedAt": "2026-12-12T12:25:38.141556+00:00",
+    "scrapedAt": "2026-12-13T05:47:49.693737+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1104,7 +1036,7 @@
     "source_kind": "journalism",
     "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
     "publishedDate": "2026-12-09T19:24:38+00:00",
-    "scrapedAt": "2026-12-12T12:25:38.141612+00:00",
+    "scrapedAt": "2026-12-13T05:47:49.693848+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1115,7 +1047,7 @@
     "source_kind": "journalism",
     "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
     "publishedDate": "2026-12-08T19:44:47+00:00",
-    "scrapedAt": "2026-12-12T12:25:38.141666+00:00",
+    "scrapedAt": "2026-12-13T05:47:49.693954+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1126,7 +1058,7 @@
     "source_kind": "journalism",
     "url": "https://twit.tv/shows/security-now/episodes/1108",
     "publishedDate": "2026-12-08T19:28:13-08:00",
-    "scrapedAt": "2026-12-12T12:25:39.495165+00:00",
+    "scrapedAt": "2026-12-13T05:47:51.081547+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1137,7 +1069,7 @@
     "source_kind": "journalism",
     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
     "publishedDate": "2026-12-10T00:00:00-06:00",
-    "scrapedAt": "2026-12-12T12:25:40.789832+00:00",
+    "scrapedAt": "2026-12-13T05:47:52.573294+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1148,7 +1080,7 @@
     "source_kind": "journalism",
     "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
     "publishedDate": "2026-12-10T00:00:00-06:00",
-    "scrapedAt": "2026-12-12T12:25:40.789917+00:00",
+    "scrapedAt": "2026-12-13T05:47:52.573417+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1159,7 +1091,7 @@
     "source_kind": "journalism",
     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
     "publishedDate": "2026-12-09T00:00:00-06:00",
-    "scrapedAt": "2026-12-12T12:25:40.789972+00:00",
+    "scrapedAt": "2026-12-13T05:47:52.573525+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1170,7 +1102,7 @@
     "source_kind": "journalism",
     "url": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
     "publishedDate": "2026-12-09T00:00:00-06:00",
-    "scrapedAt": "2026-12-12T12:25:40.790021+00:00",
+    "scrapedAt": "2026-12-13T05:47:52.573629+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1181,7 +1113,7 @@
     "source_kind": "journalism",
     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
     "publishedDate": "2026-12-09T00:00:00-06:00",
-    "scrapedAt": "2026-12-12T12:25:40.790070+00:00",
+    "scrapedAt": "2026-12-13T05:47:52.573730+00:00",
     "cve_ids_scraped": [
       "CVE-2026-142748"
     ]
@@ -1194,7 +1126,7 @@
     "source_kind": "journalism",
     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
     "publishedDate": "2026-12-08T00:00:00-06:00",
-    "scrapedAt": "2026-12-12T12:25:40.790119+00:00",
+    "scrapedAt": "2026-12-13T05:47:52.573833+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1205,7 +1137,7 @@
     "source_kind": "journalism",
     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
     "publishedDate": "2026-12-08T00:00:00-06:00",
-    "scrapedAt": "2026-12-12T12:25:40.790167+00:00",
+    "scrapedAt": "2026-12-13T05:47:52.573932+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1216,7 +1148,7 @@
     "source_kind": "journalism",
     "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
     "publishedDate": "2026-12-08T00:00:00-06:00",
-    "scrapedAt": "2026-12-12T12:25:40.790212+00:00",
+    "scrapedAt": "2026-12-13T05:47:52.574029+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1227,7 +1159,7 @@
     "source_kind": "journalism",
     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
     "publishedDate": "2026-12-07T00:00:00-06:00",
-    "scrapedAt": "2026-12-12T12:25:40.790258+00:00",
+    "scrapedAt": "2026-12-13T05:47:52.574144+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1238,18 +1170,18 @@
     "source_kind": "journalism",
     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
     "publishedDate": "2026-12-07T00:00:00-06:00",
-    "scrapedAt": "2026-12-12T12:25:40.790303+00:00",
+    "scrapedAt": "2026-12-13T05:47:52.574261+00:00",
     "cve_ids_scraped": []
   },
   {
     "id": "2e140b33a2178cb5",
-    "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
-    "summary_raw": "<p>Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/\">NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>",
+    "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+    "summary_raw": "<p>Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/\">NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>",
     "source": "Palo Alto Unit 42",
     "source_kind": "journalism",
     "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
     "publishedDate": "2026-12-11T18:38:29+00:00",
-    "scrapedAt": "2026-12-12T12:25:44.268788+00:00",
+    "scrapedAt": "2026-12-13T05:47:55.632607+00:00",
     "cve_ids_scraped": [
       "CVE-2026-105519",
       "CVE-2026-142748",
@@ -1264,7 +1196,7 @@
     "source_kind": "journalism",
     "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
     "publishedDate": "2026-12-09T17:40:58+00:00",
-    "scrapedAt": "2026-12-12T12:25:44.268863+00:00",
+    "scrapedAt": "2026-12-13T05:47:55.632738+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1275,7 +1207,7 @@
     "source_kind": "journalism",
     "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
     "publishedDate": "2026-12-07T23:00:42+00:00",
-    "scrapedAt": "2026-12-12T12:25:44.268943+00:00",
+    "scrapedAt": "2026-12-13T05:47:55.632852+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1286,7 +1218,7 @@
     "source_kind": "journalism",
     "url": "https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines",
     "publishedDate": "2026-12-09T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:45.378694+00:00",
+    "scrapedAt": "2026-12-13T05:47:56.898152+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1297,7 +1229,7 @@
     "source_kind": "journalism",
     "url": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
     "publishedDate": "2026-12-09T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:45.378759+00:00",
+    "scrapedAt": "2026-12-13T05:47:56.898276+00:00",
     "cve_ids_scraped": [
       "CVE-2026-142748"
     ]
@@ -1310,7 +1242,7 @@
     "source_kind": "journalism",
     "url": "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack",
     "publishedDate": "2026-12-08T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:45.378811+00:00",
+    "scrapedAt": "2026-12-13T05:47:56.898386+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1321,7 +1253,7 @@
     "source_kind": "journalism",
     "url": "https://www.recordedfuture.com/blog/november-2026-cve-landscape",
     "publishedDate": "2026-12-09T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:46.577633+00:00",
+    "scrapedAt": "2026-12-13T05:47:58.269012+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1332,7 +1264,7 @@
     "source_kind": "journalism",
     "url": "https://www.recordedfuture.com/blog/ai-enabled-cybercrime",
     "publishedDate": "2026-12-09T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:46.577699+00:00",
+    "scrapedAt": "2026-12-13T05:47:58.269152+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1343,7 +1275,7 @@
     "source_kind": "journalism",
     "url": "https://www.recordedfuture.com/blog/insikt-group-agent",
     "publishedDate": "2026-12-08T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:46.577750+00:00",
+    "scrapedAt": "2026-12-13T05:47:58.269272+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1354,7 +1286,7 @@
     "source_kind": "journalism",
     "url": "https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists",
     "publishedDate": "2026-12-08T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:46.577798+00:00",
+    "scrapedAt": "2026-12-13T05:47:58.269373+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1365,7 +1297,7 @@
     "source_kind": "journalism",
     "url": "https://www.recordedfuture.com/blog/threat-intelligence-analyst",
     "publishedDate": "2026-12-07T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:46.577845+00:00",
+    "scrapedAt": "2026-12-13T05:47:58.269469+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1376,7 +1308,7 @@
     "source_kind": "journalism",
     "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
     "publishedDate": "2026-12-11T22:06:33+00:00",
-    "scrapedAt": "2026-12-12T12:25:47.682312+00:00",
+    "scrapedAt": "2026-12-13T05:47:59.410494+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1387,7 +1319,7 @@
     "source_kind": "journalism",
     "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
     "publishedDate": "2026-12-11T12:04:04+00:00",
-    "scrapedAt": "2026-12-12T12:25:47.682365+00:00",
+    "scrapedAt": "2026-12-13T05:47:59.410593+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1398,7 +1330,7 @@
     "source_kind": "journalism",
     "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
     "publishedDate": "2026-12-10T12:03:43+00:00",
-    "scrapedAt": "2026-12-12T12:25:47.682408+00:00",
+    "scrapedAt": "2026-12-13T05:47:59.410682+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1409,7 +1341,7 @@
     "source_kind": "journalism",
     "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
     "publishedDate": "2026-12-09T12:03:32+00:00",
-    "scrapedAt": "2026-12-12T12:25:47.682444+00:00",
+    "scrapedAt": "2026-12-13T05:47:59.410763+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1420,7 +1352,7 @@
     "source_kind": "journalism",
     "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
     "publishedDate": "2026-12-08T12:07:27+00:00",
-    "scrapedAt": "2026-12-12T12:25:47.682483+00:00",
+    "scrapedAt": "2026-12-13T05:47:59.410846+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1431,18 +1363,7 @@
     "source_kind": "journalism",
     "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
     "publishedDate": "2026-12-07T12:03:20+00:00",
-    "scrapedAt": "2026-12-12T12:25:47.682520+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "8f17395ac3be5ad7",
-    "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-    "summary_raw": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>\n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
-    "source": "Schneier on Security",
-    "source_kind": "journalism",
-    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-    "publishedDate": "2026-12-04T22:03:12+00:00",
-    "scrapedAt": "2026-12-12T12:25:47.682557+00:00",
+    "scrapedAt": "2026-12-13T05:47:59.410929+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1453,7 +1374,7 @@
     "source_kind": "journalism",
     "url": "https://isc.sans.edu/diary/rss/33616",
     "publishedDate": "2026-12-11T18:57:58+00:00",
-    "scrapedAt": "2026-12-12T12:25:48.846857+00:00",
+    "scrapedAt": "2026-12-13T05:48:00.513478+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1464,7 +1385,7 @@
     "source_kind": "journalism",
     "url": "https://isc.sans.edu/diary/rss/33604",
     "publishedDate": "2026-12-11T12:37:07+00:00",
-    "scrapedAt": "2026-12-12T12:25:48.846934+00:00",
+    "scrapedAt": "2026-12-13T05:48:00.513594+00:00",
     "cve_ids_scraped": [
       "CVE-2024-12847"
     ]
@@ -1477,7 +1398,7 @@
     "source_kind": "journalism",
     "url": "https://isc.sans.edu/diary/rss/33608",
     "publishedDate": "2026-12-11T12:00:14+00:00",
-    "scrapedAt": "2026-12-12T12:25:48.846986+00:00",
+    "scrapedAt": "2026-12-13T05:48:00.513701+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1488,7 +1409,7 @@
     "source_kind": "journalism",
     "url": "https://isc.sans.edu/diary/rss/33606",
     "publishedDate": "2026-12-11T02:00:03+00:00",
-    "scrapedAt": "2026-12-12T12:25:48.847038+00:00",
+    "scrapedAt": "2026-12-13T05:48:00.513809+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1499,7 +1420,7 @@
     "source_kind": "journalism",
     "url": "https://isc.sans.edu/diary/rss/33602",
     "publishedDate": "2026-12-11T00:04:25+00:00",
-    "scrapedAt": "2026-12-12T12:25:48.847082+00:00",
+    "scrapedAt": "2026-12-13T05:48:00.513908+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1510,7 +1431,7 @@
     "source_kind": "journalism",
     "url": "https://isc.sans.edu/diary/rss/33600",
     "publishedDate": "2026-12-10T20:25:34+00:00",
-    "scrapedAt": "2026-12-12T12:25:48.847129+00:00",
+    "scrapedAt": "2026-12-13T05:48:00.514007+00:00",
     "cve_ids_scraped": [
       "CVE-2026-142748"
     ]
@@ -1523,7 +1444,7 @@
     "source_kind": "journalism",
     "url": "https://isc.sans.edu/diary/rss/33598",
     "publishedDate": "2026-12-10T10:35:11+00:00",
-    "scrapedAt": "2026-12-12T12:25:48.847176+00:00",
+    "scrapedAt": "2026-12-13T05:48:00.514109+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1534,7 +1455,7 @@
     "source_kind": "journalism",
     "url": "https://isc.sans.edu/diary/rss/33592",
     "publishedDate": "2026-12-09T18:20:17+00:00",
-    "scrapedAt": "2026-12-12T12:25:48.847219+00:00",
+    "scrapedAt": "2026-12-13T05:48:00.514231+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1545,7 +1466,7 @@
     "source_kind": "journalism",
     "url": "https://isc.sans.edu/diary/rss/33594",
     "publishedDate": "2026-12-09T18:12:08+00:00",
-    "scrapedAt": "2026-12-12T12:25:48.847262+00:00",
+    "scrapedAt": "2026-12-13T05:48:00.514329+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1556,7 +1477,7 @@
     "source_kind": "journalism",
     "url": "https://isc.sans.edu/diary/rss/33590",
     "publishedDate": "2026-12-09T02:00:02+00:00",
-    "scrapedAt": "2026-12-12T12:25:48.847306+00:00",
+    "scrapedAt": "2026-12-13T05:48:00.514427+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1567,7 +1488,7 @@
     "source_kind": "advisory",
     "url": "https://ubuntu.com/security/notices/USN-9787-1",
     "publishedDate": "2026-12-11T17:54:02+00:00",
-    "scrapedAt": "2026-12-12T12:25:50.311731+00:00",
+    "scrapedAt": "2026-12-13T05:48:01.997943+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1578,7 +1499,7 @@
     "source_kind": "advisory",
     "url": "https://ubuntu.com/security/notices/USN-9783-1",
     "publishedDate": "2026-12-11T00:54:26+00:00",
-    "scrapedAt": "2026-12-12T12:25:50.311799+00:00",
+    "scrapedAt": "2026-12-13T05:48:01.998068+00:00",
     "cve_ids_scraped": [
       "CVE-2026-56288",
       "CVE-2026-56289"
@@ -1592,7 +1513,7 @@
     "source_kind": "advisory",
     "url": "https://ubuntu.com/security/notices/USN-9753-2",
     "publishedDate": "2026-12-10T19:37:44+00:00",
-    "scrapedAt": "2026-12-12T12:25:50.311857+00:00",
+    "scrapedAt": "2026-12-13T05:48:01.998209+00:00",
     "cve_ids_scraped": [
       "CVE-2026-27447",
       "CVE-2026-34978",
@@ -1608,7 +1529,7 @@
     "source_kind": "advisory",
     "url": "https://ubuntu.com/security/notices/USN-9785-1",
     "publishedDate": "2026-12-10T19:23:09+00:00",
-    "scrapedAt": "2026-12-12T12:25:50.311930+00:00",
+    "scrapedAt": "2026-12-13T05:48:01.998338+00:00",
     "cve_ids_scraped": [
       "CVE-2026-115489",
       "CVE-2026-115490",
@@ -1624,7 +1545,7 @@
     "source_kind": "advisory",
     "url": "https://ubuntu.com/security/notices/USN-9784-1",
     "publishedDate": "2026-12-10T18:36:14+00:00",
-    "scrapedAt": "2026-12-12T12:25:50.311989+00:00",
+    "scrapedAt": "2026-12-13T05:48:01.998463+00:00",
     "cve_ids_scraped": [
       "CVE-2026-106165",
       "CVE-2026-121991",
@@ -1644,7 +1565,7 @@
     "source_kind": "advisory",
     "url": "https://ubuntu.com/security/notices/USN-9756-2",
     "publishedDate": "2026-12-10T17:43:51+00:00",
-    "scrapedAt": "2026-12-12T12:25:50.312051+00:00",
+    "scrapedAt": "2026-12-13T05:48:01.998587+00:00",
     "cve_ids_scraped": [
       "CVE-2026-93541",
       "CVE-2026-93542",
@@ -1661,7 +1582,7 @@
     "source_kind": "advisory",
     "url": "https://ubuntu.com/security/notices/USN-9763-1",
     "publishedDate": "2026-12-10T16:32:19+00:00",
-    "scrapedAt": "2026-12-12T12:25:50.312107+00:00",
+    "scrapedAt": "2026-12-13T05:48:01.998711+00:00",
     "cve_ids_scraped": [
       "CVE-2026-145798",
       "CVE-2026-145799",
@@ -1676,7 +1597,7 @@
     "source_kind": "advisory",
     "url": "https://ubuntu.com/security/notices/USN-9762-1",
     "publishedDate": "2026-12-10T16:28:28+00:00",
-    "scrapedAt": "2026-12-12T12:25:50.312163+00:00",
+    "scrapedAt": "2026-12-13T05:48:01.998827+00:00",
     "cve_ids_scraped": [
       "CVE-2016-3715",
       "CVE-2026-109267",
@@ -1694,7 +1615,7 @@
     "source_kind": "advisory",
     "url": "https://ubuntu.com/security/notices/USN-9782-1",
     "publishedDate": "2026-12-10T15:18:19+00:00",
-    "scrapedAt": "2026-12-12T12:25:50.312221+00:00",
+    "scrapedAt": "2026-12-13T05:48:01.998948+00:00",
     "cve_ids_scraped": [
       "CVE-2025-9403",
       "CVE-2026-40612",
@@ -1711,7 +1632,7 @@
     "source_kind": "advisory",
     "url": "https://ubuntu.com/security/notices/USN-9781-1",
     "publishedDate": "2026-12-10T14:43:50+00:00",
-    "scrapedAt": "2026-12-12T12:25:50.312274+00:00",
+    "scrapedAt": "2026-12-13T05:48:01.999058+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1722,7 +1643,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00630.html",
     "publishedDate": "2026-12-12T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.680764+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.359788+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1733,7 +1654,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00629.html",
     "publishedDate": "2026-12-11T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.680802+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.359854+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1744,7 +1665,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00628.html",
     "publishedDate": "2026-12-10T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.680828+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.359907+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1755,7 +1676,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00627.html",
     "publishedDate": "2026-12-10T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.680850+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.359960+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1766,7 +1687,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00626.html",
     "publishedDate": "2026-12-10T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.680888+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360011+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1777,7 +1698,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00625.html",
     "publishedDate": "2026-12-10T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.680909+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360060+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1788,7 +1709,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00624.html",
     "publishedDate": "2026-12-10T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.680930+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360107+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1799,7 +1720,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00623.html",
     "publishedDate": "2026-12-10T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.680950+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360177+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1810,7 +1731,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00622.html",
     "publishedDate": "2026-12-10T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.680970+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360227+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1821,7 +1742,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00621.html",
     "publishedDate": "2026-12-10T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.680990+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360274+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1832,7 +1753,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00620.html",
     "publishedDate": "2026-12-09T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681009+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360322+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1843,7 +1764,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00619.html",
     "publishedDate": "2026-12-09T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681028+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360368+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1854,7 +1775,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00618.html",
     "publishedDate": "2026-12-09T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681047+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360415+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1865,7 +1786,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00617.html",
     "publishedDate": "2026-12-09T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681075+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360460+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1876,7 +1797,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00616.html",
     "publishedDate": "2026-12-08T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681093+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360506+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1887,7 +1808,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00614.html",
     "publishedDate": "2026-12-08T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681111+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360552+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1898,7 +1819,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00615.html",
     "publishedDate": "2026-12-08T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681129+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360600+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1909,7 +1830,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00613.html",
     "publishedDate": "2026-12-07T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681147+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360648+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1920,7 +1841,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00612.html",
     "publishedDate": "2026-12-07T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681165+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360695+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1931,7 +1852,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00611.html",
     "publishedDate": "2026-12-07T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681182+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360740+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1942,7 +1863,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00610.html",
     "publishedDate": "2026-12-07T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681200+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360787+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1953,7 +1874,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00609.html",
     "publishedDate": "2026-12-06T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681218+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360840+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1964,7 +1885,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00608.html",
     "publishedDate": "2026-12-06T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681236+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360887+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1975,18 +1896,7 @@
     "source_kind": "advisory",
     "url": "https://lists.debian.org/debian-security-announce/2026/msg00607.html",
     "publishedDate": "2026-12-06T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681253+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "a658fe1a180c2312",
-    "title": "DSA-6684-1 ffmpeg - security update",
-    "summary_raw": "<a href=\"https://security-tracker.debian.org/tracker/DSA-6684-1\">https://security-tracker.debian.org/tracker/DSA-6684-1</a>",
-    "source": "Debian Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://lists.debian.org/debian-security-announce/2026/msg00606.html",
-    "publishedDate": "2026-12-05T00:00:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:51.681270+00:00",
+    "scrapedAt": "2026-12-13T05:48:03.360933+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -1997,7 +1907,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113830",
     "publishedDate": "2026-12-12T03:51:38+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.900698+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.593522+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2008,7 +1918,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113828",
     "publishedDate": "2026-12-12T03:34:50+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.900766+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.593648+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2019,7 +1929,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113829",
     "publishedDate": "2026-12-12T03:32:33+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.900819+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.593764+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2030,7 +1940,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113827",
     "publishedDate": "2026-12-12T02:40:21+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.900878+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.593872+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2041,7 +1951,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113789",
     "publishedDate": "2026-12-11T21:10:59+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.900929+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.593977+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2052,7 +1962,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113785",
     "publishedDate": "2026-12-11T18:54:35+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.900976+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.594081+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2063,7 +1973,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113783",
     "publishedDate": "2026-12-11T18:48:30+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901023+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.594221+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2074,7 +1984,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113766",
     "publishedDate": "2026-12-11T18:39:40+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901070+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.594336+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2085,7 +1995,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:109372",
     "publishedDate": "2026-12-11T18:30:25+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901114+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.594439+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2096,7 +2006,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113779",
     "publishedDate": "2026-12-11T18:25:58+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901163+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.594541+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2107,7 +2017,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113768",
     "publishedDate": "2026-12-11T18:17:08+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901209+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.594644+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2118,7 +2028,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113742",
     "publishedDate": "2026-12-11T16:42:17+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901261+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.594746+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2129,7 +2039,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112897",
     "publishedDate": "2026-12-11T16:32:46+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901309+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.594848+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2140,7 +2050,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112792",
     "publishedDate": "2026-12-11T16:29:54+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901356+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.594948+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2151,7 +2061,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113750",
     "publishedDate": "2026-12-11T16:25:14+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901402+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.595048+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2162,7 +2072,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113743",
     "publishedDate": "2026-12-11T16:00:39+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901448+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.595170+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2173,7 +2083,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113748",
     "publishedDate": "2026-12-11T15:42:04+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901494+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.595278+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2184,7 +2094,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113741",
     "publishedDate": "2026-12-11T15:41:03+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901540+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.595379+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2195,7 +2105,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113740",
     "publishedDate": "2026-12-11T15:37:46+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901586+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.595485+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2206,7 +2116,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:109527",
     "publishedDate": "2026-12-11T15:23:04+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901630+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.595587+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2217,7 +2127,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113744",
     "publishedDate": "2026-12-11T15:22:37+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901675+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.595689+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2228,7 +2138,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113732",
     "publishedDate": "2026-12-11T14:28:02+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901720+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.595789+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2239,7 +2149,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113721",
     "publishedDate": "2026-12-11T14:00:31+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901764+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.595888+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2250,7 +2160,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113722",
     "publishedDate": "2026-12-11T13:22:46+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901808+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.595986+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2261,7 +2171,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113684",
     "publishedDate": "2026-12-11T10:33:45+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901855+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.596085+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2272,7 +2182,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113682",
     "publishedDate": "2026-12-11T10:16:36+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901912+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.596203+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2283,7 +2193,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113680",
     "publishedDate": "2026-12-11T09:45:05+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.901959+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.596307+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2294,7 +2204,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113668",
     "publishedDate": "2026-12-11T09:40:40+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902006+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.596407+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2305,7 +2215,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113681",
     "publishedDate": "2026-12-11T09:39:05+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902052+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.596507+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2316,7 +2226,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113683",
     "publishedDate": "2026-12-11T09:36:22+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902099+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.596607+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2327,7 +2237,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113232",
     "publishedDate": "2026-12-11T00:45:03+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902145+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.596707+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2338,7 +2248,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113216",
     "publishedDate": "2026-12-10T21:37:45+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902194+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.596806+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2349,7 +2259,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113212",
     "publishedDate": "2026-12-10T20:25:01+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902240+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.596904+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2360,7 +2270,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113211",
     "publishedDate": "2026-12-10T20:24:51+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902286+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.597002+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2371,7 +2281,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113208",
     "publishedDate": "2026-12-10T20:17:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902332+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.597100+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2382,7 +2292,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113209",
     "publishedDate": "2026-12-10T20:15:58+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902378+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.597218+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2393,7 +2303,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:113207",
     "publishedDate": "2026-12-10T20:15:36+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902424+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.597319+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2404,7 +2314,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112930",
     "publishedDate": "2026-12-10T18:35:28+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902468+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.597417+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2415,18 +2325,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112866",
     "publishedDate": "2026-12-10T17:29:12+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902515+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "d7a7a45d40c52514",
-    "title": "RHSA-2026:112937: Important: Satellite 6.19 security update",
-    "summary_raw": "A security update for Red Hat Satellite 6.19 is now available.\n\nRed Hat Product Security has rated this update as having a security impact\nof Important. A Common Vulnerability Scoring System (CVSS) base score,\nwhich gives a detailed severity rating, is available for each vulnerability\nfrom the CVE links in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:112937",
-    "publishedDate": "2026-12-10T16:48:32+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902560+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.597515+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2437,7 +2336,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112933",
     "publishedDate": "2026-12-10T16:47:51+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902606+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.597614+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2448,7 +2347,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112936",
     "publishedDate": "2026-12-10T16:47:02+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902652+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.597713+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2459,7 +2358,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112931",
     "publishedDate": "2026-12-10T16:46:11+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902697+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.597811+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2470,7 +2369,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112863",
     "publishedDate": "2026-12-10T16:00:13+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902742+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.597909+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2481,7 +2380,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112760",
     "publishedDate": "2026-12-10T15:55:55+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902788+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.598008+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2492,7 +2391,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112781",
     "publishedDate": "2026-12-10T15:41:18+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902835+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.598107+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2503,7 +2402,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112741",
     "publishedDate": "2026-12-10T14:24:33+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902887+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.598226+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2514,7 +2413,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112713",
     "publishedDate": "2026-12-10T14:11:56+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902936+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.598328+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2525,7 +2424,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112727",
     "publishedDate": "2026-12-10T13:43:03+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.902981+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.598426+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2536,7 +2435,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112623",
     "publishedDate": "2026-12-10T12:20:51+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903026+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.598524+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2547,7 +2446,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112638",
     "publishedDate": "2026-12-10T12:03:19+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903074+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.598621+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2558,7 +2457,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112631",
     "publishedDate": "2026-12-10T12:02:39+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903119+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.598719+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2569,7 +2468,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112649",
     "publishedDate": "2026-12-10T12:02:24+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903164+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.598818+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2580,7 +2479,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112703",
     "publishedDate": "2026-12-10T11:59:43+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903208+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.598915+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2591,7 +2490,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:106665",
     "publishedDate": "2026-12-10T11:44:55+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903252+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.599012+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2602,7 +2501,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:106683",
     "publishedDate": "2026-12-10T11:44:25+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903297+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.599111+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2613,7 +2512,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112639",
     "publishedDate": "2026-12-10T11:38:30+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903342+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.599230+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2624,7 +2523,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112620",
     "publishedDate": "2026-12-10T11:36:44+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903389+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.599332+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2635,7 +2534,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:106666",
     "publishedDate": "2026-12-10T11:35:54+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903433+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.599431+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2646,7 +2545,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:106684",
     "publishedDate": "2026-12-10T11:35:51+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903477+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.599529+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2657,7 +2556,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112651",
     "publishedDate": "2026-12-10T11:32:19+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903521+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.599628+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2668,7 +2567,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112618",
     "publishedDate": "2026-12-10T11:30:59+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903564+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.599725+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2679,7 +2578,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112634",
     "publishedDate": "2026-12-10T10:46:24+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903608+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.599823+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2690,7 +2589,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112640",
     "publishedDate": "2026-12-10T10:38:19+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903651+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.599922+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2701,7 +2600,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112624",
     "publishedDate": "2026-12-10T10:31:57+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903694+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.600019+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2712,7 +2611,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112650",
     "publishedDate": "2026-12-10T10:30:05+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903738+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.600118+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2723,7 +2622,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112636",
     "publishedDate": "2026-12-10T10:29:38+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903782+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.600237+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2734,7 +2633,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112632",
     "publishedDate": "2026-12-10T10:29:22+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903825+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.600346+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2745,7 +2644,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112648",
     "publishedDate": "2026-12-10T10:28:38+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903876+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.600446+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2756,7 +2655,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112641",
     "publishedDate": "2026-12-10T10:27:17+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903921+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.600543+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2767,7 +2666,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112619",
     "publishedDate": "2026-12-10T10:15:25+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.903967+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.600641+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2778,7 +2677,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112633",
     "publishedDate": "2026-12-10T10:13:51+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904011+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.600738+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2789,7 +2688,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112635",
     "publishedDate": "2026-12-10T10:09:50+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904055+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.600836+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2800,7 +2699,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112621",
     "publishedDate": "2026-12-10T10:04:10+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904099+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.600933+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2811,7 +2710,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112622",
     "publishedDate": "2026-12-10T10:03:30+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904144+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.601029+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2822,7 +2721,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112626",
     "publishedDate": "2026-12-10T10:01:05+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904188+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.601126+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -2833,502 +2732,7 @@
     "source_kind": "advisory",
     "url": "https://access.redhat.com/errata/RHSA-2026:112625",
     "publishedDate": "2026-12-10T09:57:15+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904232+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "dd5b921b7ce5a23d",
-    "title": "RHSA-2026:111465: Moderate: luksmeta security update",
-    "summary_raw": "An update for luksmeta is now available for Red Hat Enterprise Linux 9.8 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111465",
-    "publishedDate": "2026-12-09T22:35:23+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904276+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "696e3c283aded4c8",
-    "title": "RHSA-2026:111605: Moderate: libreswan security, bug fix, and enhancement update",
-    "summary_raw": "An update for libreswan is now available for Red Hat Enterprise Linux 9.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111605",
-    "publishedDate": "2026-12-09T21:20:54+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904319+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "593e890370200161",
-    "title": "RHSA-2026:111913: Important: webkit2gtk3 security update",
-    "summary_raw": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111913",
-    "publishedDate": "2026-12-09T20:51:25+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904363+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "380803923023a83e",
-    "title": "RHSA-2026:111860: Important: dovecot security update",
-    "summary_raw": "An update for dovecot is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111860",
-    "publishedDate": "2026-12-09T20:40:20+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904407+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "16e0b398dd855883",
-    "title": "RHSA-2026:111696: Important: gstreamer1-plugins-base security update",
-    "summary_raw": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.6 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111696",
-    "publishedDate": "2026-12-09T20:31:01+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904450+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "4f98065d4b480899",
-    "title": "RHSA-2026:111858: Important: dovecot security update",
-    "summary_raw": "An update for dovecot is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111858",
-    "publishedDate": "2026-12-09T20:24:26+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904495+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "e71ae9f2d7e34054",
-    "title": "RHSA-2026:111497: Important: redis:7 security, bug fix, and enhancement update",
-    "summary_raw": "An update for the redis:7 module is now available for Red Hat Enterprise Linux 9.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111497",
-    "publishedDate": "2026-12-09T19:54:33+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904538+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "560440cca72d793f",
-    "title": "RHSA-2026:111662: Important: kernel security update",
-    "summary_raw": "An update for kernel is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111662",
-    "publishedDate": "2026-12-09T19:45:44+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904582+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "cad47fcf707b0583",
-    "title": "RHSA-2026:111663: Important: kernel-rt security update",
-    "summary_raw": "An update for kernel-rt is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111663",
-    "publishedDate": "2026-12-09T18:49:31+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904625+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "b52e5d56d9f3378a",
-    "title": "RHSA-2026:111580: Important: resource-agents security update",
-    "summary_raw": "An update for resource-agents is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111580",
-    "publishedDate": "2026-12-09T18:11:06+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904669+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "e3482b880e2404c6",
-    "title": "RHSA-2026:111509: Important: kernel security, bug fix, and enhancement update",
-    "summary_raw": "An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111509",
-    "publishedDate": "2026-12-09T18:09:54+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904712+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "e85b607b49ee7da9",
-    "title": "RHSA-2026:111466: Important: openssl security, bug fix, and enhancement update",
-    "summary_raw": "An update for openssl is now available for Red Hat Enterprise Linux 9.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111466",
-    "publishedDate": "2026-12-09T18:07:54+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904756+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "c24dd7d8185d5c04",
-    "title": "RHSA-2026:111579: Important: resource-agents security update",
-    "summary_raw": "An update for resource-agents is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111579",
-    "publishedDate": "2026-12-09T18:01:39+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904800+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "1bb1fe3fa5ce78d3",
-    "title": "RHSA-2026:111464: Moderate: luksmeta security update",
-    "summary_raw": "An update for luksmeta is now available for Red Hat Enterprise Linux 9.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111464",
-    "publishedDate": "2026-12-09T18:01:30+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904844+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "79c33b5c87a42f95",
-    "title": "RHSA-2026:111487: Important: gstreamer1-plugins-base security update",
-    "summary_raw": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.8 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111487",
-    "publishedDate": "2026-12-09T17:52:11+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904893+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "19ccafa0a743f19f",
-    "title": "RHSA-2026:111506: Important: gegl04 security update",
-    "summary_raw": "An update for gegl04 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111506",
-    "publishedDate": "2026-12-09T17:36:26+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904937+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "2c643e436ca1eee2",
-    "title": "RHSA-2026:111514: Important: postgresql16 security update",
-    "summary_raw": "An update for postgresql16 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111514",
-    "publishedDate": "2026-12-09T17:32:31+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.904982+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "aa03b9c8b2fbdcc1",
-    "title": "RHSA-2026:111503: Important: iperf3 security update",
-    "summary_raw": "An update for iperf3 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111503",
-    "publishedDate": "2026-12-09T17:17:03+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905026+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "7e5acbb43a3b967b",
-    "title": "RHSA-2026:111508: Important: gegl04 security update",
-    "summary_raw": "An update for gegl04 is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111508",
-    "publishedDate": "2026-12-09T17:16:06+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905070+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "6083fef189186e52",
-    "title": "RHSA-2026:111499: Important: gegl security update",
-    "summary_raw": "An update for gegl is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111499",
-    "publishedDate": "2026-12-09T17:08:31+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905114+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "413bdc07cfe66836",
-    "title": "RHSA-2026:111500: Important: gegl security update",
-    "summary_raw": "An update for gegl is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111500",
-    "publishedDate": "2026-12-09T17:03:06+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905158+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "cb5656411f475b6c",
-    "title": "RHSA-2026:111502: Important: iperf3 security update",
-    "summary_raw": "An update for iperf3 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111502",
-    "publishedDate": "2026-12-09T17:02:58+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905202+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "e2d15cd16faf8070",
-    "title": "RHSA-2026:111501: Important: gegl security update",
-    "summary_raw": "An update for gegl is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111501",
-    "publishedDate": "2026-12-09T17:01:21+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905245+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "e1e636ebd60720ef",
-    "title": "RHSA-2026:111507: Important: gegl04 security update",
-    "summary_raw": "An update for gegl04 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111507",
-    "publishedDate": "2026-12-09T16:59:26+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905289+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "4c0f58ebeafe3c52",
-    "title": "RHSA-2026:111504: Important: iperf3 security update",
-    "summary_raw": "An update for iperf3 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111504",
-    "publishedDate": "2026-12-09T16:52:16+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905335+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "c2ba7a62a742cb52",
-    "title": "RHSA-2026:111474: Moderate: luksmeta security update",
-    "summary_raw": "An update for luksmeta is now available for Red Hat Enterprise Linux 8.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111474",
-    "publishedDate": "2026-12-09T16:51:16+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905381+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "e6999367003f8678",
-    "title": "RHSA-2026:111473: Moderate: luksmeta security update",
-    "summary_raw": "An update for luksmeta is now available for Red Hat Enterprise Linux 10.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111473",
-    "publishedDate": "2026-12-09T16:49:51+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905427+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "340ef1d27cd5e848",
-    "title": "RHSA-2026:111468: Important: openssl security, bug fix, and enhancement update",
-    "summary_raw": "An update for openssl is now available for Red Hat Enterprise Linux 10.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111468",
-    "publishedDate": "2026-12-09T16:25:15+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905471+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "27676e8d10ed5634",
-    "title": "RHSA-2026:111387: Important: gstreamer1-plugins-base security update",
-    "summary_raw": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111387",
-    "publishedDate": "2026-12-09T16:16:50+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905516+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "8094f4cc9a985784",
-    "title": "RHSA-2026:111322: Important: libimobiledevice security update",
-    "summary_raw": "An update for libimobiledevice is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111322",
-    "publishedDate": "2026-12-09T16:13:48+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905561+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "8b1995e09cd472e3",
-    "title": "RHSA-2026:111321: Important: libimobiledevice security update",
-    "summary_raw": "An update for libimobiledevice is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111321",
-    "publishedDate": "2026-12-09T16:10:00+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905609+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "2663553314852690",
-    "title": "RHSA-2026:111478: Important: dovecot security update",
-    "summary_raw": "An update for dovecot is now available for Red Hat Enterprise Linux 10.0 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111478",
-    "publishedDate": "2026-12-09T14:38:53+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905653+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "d818bce97b7e78bf",
-    "title": "RHSA-2026:111479: Moderate: gawk security update",
-    "summary_raw": "An update for gawk is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111479",
-    "publishedDate": "2026-12-09T14:29:26+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905700+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "c447ee59d34a7fe0",
-    "title": "RHSA-2026:111482: Moderate: gawk security update",
-    "summary_raw": "An update for gawk is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111482",
-    "publishedDate": "2026-12-09T14:28:15+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905744+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "209fc1be8e14ab6e",
-    "title": "RHSA-2026:111481: Moderate: gawk security update",
-    "summary_raw": "An update for gawk is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111481",
-    "publishedDate": "2026-12-09T14:24:37+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905788+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "cc4584b573e8e098",
-    "title": "RHSA-2026:111457: Important: libreswan security update",
-    "summary_raw": "An update for libreswan is now available for Red Hat Enterprise Linux 9.6 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111457",
-    "publishedDate": "2026-12-09T13:25:18+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905832+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "6295d4bf163d62a8",
-    "title": "RHSA-2026:111458: Important: gstreamer-plugins-base security update",
-    "summary_raw": "An update for gstreamer-plugins-base is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111458",
-    "publishedDate": "2026-12-09T13:23:58+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905883+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "8315c4765021fc9c",
-    "title": "RHSA-2026:111400: Moderate: rpm security update",
-    "summary_raw": "An update for rpm is now available for Red Hat Enterprise Linux 9.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111400",
-    "publishedDate": "2026-12-09T13:04:08+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905927+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "d1bd764f3f858e35",
-    "title": "RHSA-2026:111340: Moderate: cups security, bug fix, and enhancement update",
-    "summary_raw": "An update for cups is now available for Red Hat Enterprise Linux 10.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111340",
-    "publishedDate": "2026-12-09T12:57:35+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.905970+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "0482cffab97c58ee",
-    "title": "RHSA-2026:111448: Important: gstreamer1-plugins-base security update",
-    "summary_raw": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 10.0 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111448",
-    "publishedDate": "2026-12-09T12:54:58+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.906014+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "048dc991a55febcf",
-    "title": "RHSA-2026:111449: Important: webkit2gtk3 security update",
-    "summary_raw": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111449",
-    "publishedDate": "2026-12-09T12:53:03+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.906058+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "57a18b27e064bf22",
-    "title": "RHSA-2026:111450: Important: webkit2gtk3 security update",
-    "summary_raw": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111450",
-    "publishedDate": "2026-12-09T12:50:26+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.906102+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "398ee03ea92eb169",
-    "title": "RHSA-2026:111445: Important: kernel security, bug fix, and enhancement update",
-    "summary_raw": "An update for kernel is now available for Red Hat Enterprise Linux 10.0 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111445",
-    "publishedDate": "2026-12-09T12:45:06+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.906146+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "76a77023533028c8",
-    "title": "RHSA-2026:111337: Moderate: cups security, bug fix, and enhancement update",
-    "summary_raw": "An update for cups is now available for Red Hat Enterprise Linux 9.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111337",
-    "publishedDate": "2026-12-09T12:35:55+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.906189+00:00",
-    "cve_ids_scraped": []
-  },
-  {
-    "id": "33cca3459224c8b4",
-    "title": "RHSA-2026:111239: Important: kernel security update",
-    "summary_raw": "An update for kernel is now available for Red Hat Enterprise Linux 9.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "source": "Red Hat Security Advisories",
-    "source_kind": "advisory",
-    "url": "https://access.redhat.com/errata/RHSA-2026:111239",
-    "publishedDate": "2026-12-09T12:28:05+00:00",
-    "scrapedAt": "2026-12-12T12:25:52.906233+00:00",
+    "scrapedAt": "2026-12-13T05:48:04.601260+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3339,18 +2743,18 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1113190/",
     "publishedDate": "2026-12-11T17:21:45+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.126614+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.816061+00:00",
     "cve_ids_scraped": []
   },
   {
     "id": "1dc5f98b4130f3fc",
     "title": "[$] Better response time on heterogeneous systems",
-    "summary_raw": "The Linux CPU scheduler is the result of the work of developers over\ndecades, always trying to ensure that the right processes receive the CPU\ntime they need without delay.  The <a href=\"https://lwn.net/Articles/224865/\">rotating\nstaircase deadline scheduler</a> attempt by Con Kolivas, the <a href=\"https://lwn.net/Articles/230574/\">completely fair scheduler</a>, the <a href=\"https://lwn.net/Articles/925371/\">EEVDF scheduler</a>, and the <a href=\"https://lwn.net/Articles/922405/\">extensible scheduler class</a> all have focus on\npicking the correct task to run.  But <i>how</i> a task runs is also\nimportant for responsiveness, especially on today's complex CPUs.  <a href=\"https://lwn.net/ml/all/20261126051429.14091-1-qyousef@layalina.io\">This series from\nQais Yousef</a> is aimed at ensuring that latency-sensitive tasks not only\nrun quickly, but that they run on the correct CPU, operating at at the\nright frequency as well.",
+    "summary_raw": "The Linux CPU scheduler is the result of the work of developers over\ndecades, always trying to ensure that the right processes receive the CPU\ntime they need without delay.  The <a href=\"https://lwn.net/Articles/224865/\">rotating\nstaircase deadline scheduler</a> attempt by Con Kolivas, the <a href=\"https://lwn.net/Articles/230574/\">completely fair scheduler</a>, the <a href=\"https://lwn.net/Articles/925371/\">EEVDF scheduler</a>, and the <a href=\"https://lwn.net/Articles/922405/\">extensible scheduler class</a> all have focus on\npicking the correct task to run.  But <i>how</i> a task runs is also\nimportant for responsiveness, especially on today's complex CPUs.  <a href=\"https://lwn.net/ml/all/20261126051429.14091-1-qyousef@layalina.io\">This series from\nQais Yousef</a> is aimed at ensuring that latency-sensitive tasks not only\nrun quickly, but that they run on the correct CPU, operating at the\nright frequency as well.",
     "source": "LWN.net",
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1112689/",
     "publishedDate": "2026-12-11T15:04:35+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.126683+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.816207+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3361,7 +2765,7 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1113166/",
     "publishedDate": "2026-12-11T14:45:49+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.126737+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.816325+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3372,7 +2776,7 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1112900/",
     "publishedDate": "2026-12-11T14:06:23+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.126791+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.816438+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3383,7 +2787,7 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1113163/",
     "publishedDate": "2026-12-11T14:06:15+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.126843+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.816552+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3394,7 +2798,7 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1111617/",
     "publishedDate": "2026-12-10T15:17:05+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.126911+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.816672+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3405,7 +2809,7 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1112853/",
     "publishedDate": "2026-12-10T14:17:13+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.126962+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.816780+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3416,7 +2820,7 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1111140/",
     "publishedDate": "2026-12-10T00:10:15+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.127014+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.816892+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3427,7 +2831,7 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1110599/",
     "publishedDate": "2026-12-09T14:53:50+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.127062+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.816997+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3438,7 +2842,7 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1112672/",
     "publishedDate": "2026-12-09T14:31:53+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.127111+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.817106+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3449,7 +2853,7 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1112323/",
     "publishedDate": "2026-12-08T19:13:12+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.127164+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.817244+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3460,7 +2864,7 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1108845/",
     "publishedDate": "2026-12-08T15:00:11+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.127210+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.817350+00:00",
     "cve_ids_scraped": [
       "CVE-2026-109518"
     ]
@@ -3473,7 +2877,7 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1112290/",
     "publishedDate": "2026-12-08T14:59:35+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.127260+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.817464+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3484,7 +2888,7 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1112286/",
     "publishedDate": "2026-12-08T14:28:19+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.127307+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.817571+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3495,7 +2899,7 @@
     "source_kind": "journalism",
     "url": "https://lwn.net/Articles/1107815/",
     "publishedDate": "2026-12-07T17:36:05+00:00",
-    "scrapedAt": "2026-12-12T12:25:54.127360+00:00",
+    "scrapedAt": "2026-12-13T05:48:05.817688+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3506,7 +2910,7 @@
     "source_kind": "journalism",
     "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
     "publishedDate": "2026-12-10T22:01:44+00:00",
-    "scrapedAt": "2026-12-12T12:25:55.338471+00:00",
+    "scrapedAt": "2026-12-13T05:48:07.257551+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3517,7 +2921,7 @@
     "source_kind": "journalism",
     "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
     "publishedDate": "2026-12-10T01:36:41+00:00",
-    "scrapedAt": "2026-12-12T12:25:55.338538+00:00",
+    "scrapedAt": "2026-12-13T05:48:07.257678+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3528,7 +2932,7 @@
     "source_kind": "journalism",
     "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
     "publishedDate": "2026-12-09T18:29:37+00:00",
-    "scrapedAt": "2026-12-12T12:25:55.338591+00:00",
+    "scrapedAt": "2026-12-13T05:48:07.257792+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3539,7 +2943,7 @@
     "source_kind": "journalism",
     "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
     "publishedDate": "2026-12-09T17:01:50+00:00",
-    "scrapedAt": "2026-12-12T12:25:55.338641+00:00",
+    "scrapedAt": "2026-12-13T05:48:07.257899+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3550,7 +2954,7 @@
     "source_kind": "journalism",
     "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
     "publishedDate": "2026-12-08T20:06:26+00:00",
-    "scrapedAt": "2026-12-12T12:25:55.338691+00:00",
+    "scrapedAt": "2026-12-13T05:48:07.258013+00:00",
     "cve_ids_scraped": []
   },
   {
@@ -3561,7 +2965,7 @@
     "source_kind": "journalism",
     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
     "publishedDate": "2026-12-07T16:54:29+00:00",
-    "scrapedAt": "2026-12-12T12:25:55.338740+00:00",
+    "scrapedAt": "2026-12-13T05:48:07.258117+00:00",
     "cve_ids_scraped": []
   }
 ]
