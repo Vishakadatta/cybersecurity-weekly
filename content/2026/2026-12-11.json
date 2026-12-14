@@ -1,0 +1,364 @@
+{
+  "edition": "2026-12-11",
+  "year": "2026",
+  "editionLabel": "Dec 4 \u2013 11, 2026",
+  "generatedAt": "2026-12-14T08:46:35.343596+00:00",
+  "subjectLine": "Mass NemesIIS Exploitation Targets ASP.NET Keys; HashiCorp HCP Terraform Breached",
+  "weekIntro": "This week, enterprise perimeters face severe pressure from the mass exploitation of Microsoft IIS and ASP.NET machine keys alongside an unauthorized breach exposing HashiCorp HCP Terraform customer environments. Compounding these threats, active campaigns continue to pummel edge firewalls and long-standing Linux core components, underscoring the urgent need for credential rotation and rapid patch validation.",
+  "articles": [
+    {
+      "id": "33f6785d4735a95c",
+      "title": "Critical 'NemesIIS' and IIS Flaws Face Mass Exploitation to Harvest ASP.NET Machine Keys",
+      "summary": "Attackers are actively exploiting critical Microsoft IIS and ASP.NET flaws, led by NemesIIS (CVE-2026-142748), an unauthenticated remote code execution vulnerability triggered via a single HTTP request. Threat actors are deploying ransomware, backdoors, and leveraging tools like the ARTEX framework to steal ASP.NET machine keys, granting persistent post-patch execution across thousands of servers.",
+      "impact": "Stolen machineKeys allow adversaries to execute arbitrary code via deserialization even after security updates are installed, leaving exposed enterprise workloads like Exchange and SharePoint permanently compromised until credentials are cycled.",
+      "action": "Apply the December security updates for .NET Framework and IIS immediately, complete all required server reboots, and rotate ASP.NET machineKeys and database secrets across all exposed servers.",
+      "sources": [
+        {
+          "name": "Krebs on Security",
+          "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+        },
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+        },
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+        },
+        {
+          "name": "CrowdStrike Blog",
+          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
+        },
+        {
+          "name": "Palo Alto Unit 42",
+          "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+        },
+        {
+          "name": "Sophos News",
+          "url": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys"
+        },
+        {
+          "name": "SANS Internet Storm Center",
+          "url": "https://isc.sans.edu/diary/rss/33616"
+        },
+        {
+          "name": "SANS Internet Storm Center",
+          "url": "https://isc.sans.edu/diary/rss/33600"
+        },
+        {
+          "name": "SANS Internet Storm Center",
+          "url": "https://isc.sans.edu/diary/rss/33592"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "publishedDate": "2026-12-09T00:00:00+00:00",
+      "cve_ids": [
+        "CVE-2026-105519",
+        "CVE-2026-142748",
+        "CVE-2026-145693",
+        "CVE-2026-145705"
+      ],
+      "affected_systems": [
+        "Microsoft Internet Information Services (IIS)",
+        "ASP.NET on .NET Framework 3.5, 4.6.2\u20134.8.1",
+        "Windows Server 2012\u20132025",
+        "Windows 10",
+        "Windows 11",
+        "Microsoft Exchange Server",
+        "SharePoint Server",
+        "Windows HTTP.sys"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "78a5104c9a35517d",
+      "title": "Plume Castle Exploits SharePoint Zero\u2011Day and Deploys Firmware\u2011Resistant NetScaler Bootkit",
+      "summary": "Plume Castle (formerly UNC6851) leveraged a zero\u2011day in Microsoft SharePoint Server (CVE\u20112026\u201156164) two months before Microsoft released a patch, then used compromised Citrix NetScaler gateways to install the FLASHHILL bootkit, which resists firmware upgrades and maintains long\u2011term access to internal Windows domains.",
+      "impact": "Security teams must assume that patching alone will not evict the threat; persistent footholds can survive reboots and firmware updates, exposing critical data and intellectual property.",
+      "action": "Immediately deploy emergency mitigations for CVE\u20112026\u201156164, isolate and investigate NetScaler appliances, and conduct thorough forensic sweeps for FLASHHILL/SMOKEHILL artifacts.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "publishedDate": "2026-12-11T14:49:37+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Microsoft SharePoint Server",
+        "Citrix NetScaler gateways",
+        "Citrix StoreFront IIS servers",
+        "Windows domain environments"
+      ],
+      "threat_actor": "Plume Castle",
+      "tier": 1
+    },
+    {
+      "id": "4e897eff3b0ce097",
+      "title": "HashiCorp Confirms Unauthorized Access to HCP Terraform Affects Subset of Customers",
+      "summary": "HashiCorp disclosed that an unauthorized intrusion into its HCP Terraform service compromised a small subset of customers, exposing potentially sensitive Terraform state files, variables, provider credentials, and tokens while the service remains offline.",
+      "impact": "Security teams must assume that confidential infrastructure data may have been accessed and evaluate the scope of exposure for any workloads managed through HCP Terraform.",
+      "action": "Immediately review HashiCorp communications, rotate all credentials stored in affected Terraform state, and audit Terraform configurations for signs of tampering.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "publishedDate": "2026-12-12T16:23:27+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "HashiCorp Cloud Platform (HCP) Terraform"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "9c4e2559dc9615d9",
+      "title": "Critical Fortinet FortiManager/FortiAnalyzer Authentication Bypass Under Active Exploitation (CVE\u20112026\u2011147577)",
+      "summary": "A critical authentication bypass (CVE\u20112026\u2011147577, CVSS\u202f9.6) in Fortinet FortiManager and FortiAnalyzer allows unauthenticated attackers to execute arbitrary code via crafted HTTP/HTTPS requests and is being actively exploited in the wild.",
+      "impact": "Security teams must assume that any unpatched FortiManager or FortiAnalyzer instance could be compromised and used for remote code execution.",
+      "action": "Apply the vendor\u2011provided patches (FortiManager/FortiAnalyzer 8.0.3, 7.6.9 or later) immediately and enforce IP\u2011based admin access controls as a mitigation.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "publishedDate": "2026-12-11T00:14:25+05:30",
+      "cve_ids": [
+        "CVE-2026-147577"
+      ],
+      "affected_systems": [
+        "FortiAnalyzer 8.0.1 through 8.0.2",
+        "FortiAnalyzer 7.6.8",
+        "FortiAnalyzer Cloud 8.0.1 through 8.0.2",
+        "FortiAnalyzer Cloud 7.6.8",
+        "FortiManager 8.0.1 through 8.0.2",
+        "FortiManager 7.6.8",
+        "FortiManager Cloud 8.0.1 through 8.0.2",
+        "FortiManager Cloud 7.6.8"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "d9c92f87278d2306",
+      "title": "Critical PAN\u2011OS SAML Flaw (CVE\u20112026\u20110342) Actively Exploited, Causes Firewall Reboots",
+      "summary": "Palo Alto Networks confirms active exploitation of CVE\u20112026\u20110342, an improper SAML signature validation bug in PAN\u2011OS that lets unauthenticated users trigger denial\u2011of\u2011service reboots or unauthorized internal requests. The flaw affects PAN\u2011OS versions prior to 12.2.4\u2011h5, 12.1.4\u2011h16, 11.2.4\u2011h26, 11.1.4\u2011h41, 10.2.",
+      "impact": "Firewalls may repeatedly reboot into maintenance mode, disrupting traffic and exposing internal services to unauthorized access. Security teams lose visibility and control over perimeter defenses.",
+      "action": "Apply the Palo Alto Networks emergency patches for all listed PAN\u2011OS, Panorama, and Prisma Access versions immediately and restrict management\u2011interface and captive\u2011portal access to trusted internal IPs.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "publishedDate": "2026-12-10T17:37:40-05:00",
+      "cve_ids": [
+        "CVE-2026-0342"
+      ],
+      "affected_systems": [
+        "PAN\u2011OS on PA\u2011Series firewalls",
+        "PAN\u2011OS on VM\u2011Series firewalls",
+        "Panorama (virtual and M\u2011Series)",
+        "Prisma Access"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "180c455b0154719c",
+      "title": "26\u2011Year\u2011Old glibc Vulnerability (CVE\u20112026\u2011136270) Enables Local Privilege Escalation on Ubuntu and Debian",
+      "summary": "A flaw in GNU C Library (glibc) present since November\u202f2000 (versions\u202f2.2\u20112.44) allows local attackers to gain root via setuid binaries by bypassing the AT_SECURE environment check. The issue is tracked as CVE\u20112026\u2011136270 with a CVSS\u202f7.8 score.",
+      "impact": "Systems running vulnerable glibc can be compromised by any attacker with local access, enabling privilege escalation to root through any setuid program. This affects all Ubuntu releases from 22.04\u202fLTS to 26.10 and Debian 12/13, as well as any distribution that ships the affected glibc.",
+      "action": "Immediately update glibc to the patched packages released for Ubuntu and Debian, or apply the upstream fix if using other distributions.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "publishedDate": "2026-12-09T20:24:01+05:30",
+      "cve_ids": [
+        "CVE-2026-136270"
+      ],
+      "affected_systems": [
+        "glibc 2.2 \u2013 2.44",
+        "Ubuntu 26.10 (libc6 2.44-1ubuntu2.2)",
+        "Ubuntu 26.04 LTS (libc6 2.43-2ubuntu2.8)",
+        "Ubuntu 24.04 LTS (libc6 2.39-0ubuntu8.13)",
+        "Ubuntu 22.04 LTS (libc6 2.35-0ubuntu3.19)",
+        "Debian 13 (trixie) (glibc 2.41-12+deb13u6)",
+        "Debian 12 (bookworm) (glibc 2.36-9+deb12u15)"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "e0e092095812203b",
+      "title": "Four gVisor Flaws Enable Container Escape to Host Root",
+      "summary": "Researchers discovered a chain of four vulnerabilities in Google\u2019s gVisor sandbox that allow a malicious container image to break out of the sandbox and execute code as root on the host system, even with default configuration.",
+      "impact": "The flaws give attackers full read/write access to the host\u2019s root filesystem, compromising any environment that relies on gVisor for isolation of untrusted workloads.",
+      "action": "Upgrade gVisor to release\u201120261130.0 or later immediately and verify that all containers are running the patched version.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "publishedDate": "2026-12-09T18:10:00+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "gVisor"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "3eb49802400ec65b",
+      "title": "GitHub Confirms Breach of 4,300 Internal Repositories in May Supply\u2011Chain Attack",
+      "summary": "GitHub disclosed that attackers accessed approximately 4,300 internal repositories in the May 2026 supply\u2011chain incident, exposing operational and administrative data from enterprise customers, including a private key used to sign...",
+      "impact": "Security teams must assume that internal configuration, support, and credential data may be compromised and that the exposed signing key could have been used to forge update packages.",
+      "action": "Rotate all GitHub Enterprise Server signing keys immediately and audit internal repositories for any leaked customer information.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "publishedDate": "2026-12-11T05:58:58-05:00",
+      "cve_ids": [],
+      "affected_systems": [
+        "GitHub Enterprise Server"
+      ],
+      "threat_actor": null,
+      "tier": 3
+    },
+    {
+      "id": "05135b739b79bc5b",
+      "title": "Critical Vite RCE Flaw (CVE\u20112026\u2011140097) Weaponized to Deploy Havoc C2 via Steganographic Rust Loader",
+      "summary": "Attackers exploit CVE\u20112026\u2011140097, an improper escaping bug in Vite\u2019s dev server, to deliver a Rust\u2011compiled loader that hides shellcode in a fake battery\u2011chemistry TSV file.",
+      "impact": "The vulnerability enables remote code execution on any exposed Vite development server, allowing threat actors to gain persistent footholds on Windows hosts and exfiltrate data via encrypted C2 channels.",
+      "action": "Patch Vite to the latest version released after December 2026 and immediately block external access to dev servers.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "publishedDate": "2026-12-11T22:11:37+05:30",
+      "cve_ids": [
+        "CVE-2026-140097"
+      ],
+      "affected_systems": [
+        "Vite (frontend build tool and development server)",
+        "Windows hosts running dllhost.exe (process hollowing target)"
+      ],
+      "threat_actor": null,
+      "tier": 3
+    },
+    {
+      "id": "162952dfcef95f7a",
+      "title": "Apache HTTP Server 2.4.72 Patches Critical HTTP/2 Remote Code Execution Flaw",
+      "summary": "A critical heap\u2011corruption bug in Apache HTTP Server\u2019s mod_http2 (CVE\u20112026\u2011137827) allows remote code execution on any server with HTTP/2 enabled and reverse DNS lookups active. The flaw affects versions 2.4.",
+      "impact": "Servers running vulnerable Apache HTTP Server versions can be compromised, leading to full system takeover or service disruption. The issue is exploitable only when both HTTP/2 and reverse DNS lookups (e.g., Require host or HostnameLookups) are configured.",
+      "action": "Upgrade immediately to Apache HTTP Server 2.4.72 or later and disable unnecessary reverse DNS lookups on HTTP/2 connections.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "publishedDate": "2026-12-10T12:57:01+05:30",
+      "cve_ids": [
+        "CVE-2026-137827"
+      ],
+      "affected_systems": [
+        "Apache HTTP Server 2.4.17\u20112.4.71 (mod_http2)"
+      ],
+      "threat_actor": null,
+      "tier": 3
+    },
+    {
+      "id": "34d4aebbbdc025dc",
+      "title": "TurnTag Malware Manipulates Alarms and Settings on Internet-Exposed Rockwell PLCs",
+      "summary": "TurnTag, a Python-based tool identified by Dragos, has overwritten configuration values, silenced alarms, and altered tag data on over 300 publicly accessible Rockwell Automation CompactLogix and ControlLogix PLCs across water,...",
+      "impact": "Security teams face covert process disruption and potential health or environmental incidents, as compromised controllers continue to appear normal until physical effects surface.",
+      "action": "Audit all internet\u2011exposed Rockwell PLCs, remove public access, and implement strict network segmentation and monitoring for unauthorized configuration changes.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "publishedDate": "2026-12-09T19:57:04+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Rockwell Automation CompactLogix PLCs",
+        "Rockwell Automation ControlLogix PLCs"
+      ],
+      "threat_actor": "Struvite (linked to Cyber Aveng3rs/Bauxite)",
+      "tier": 3
+    }
+  ]
+}
