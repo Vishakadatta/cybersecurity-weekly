@@ -3607,5 +3607,115 @@
     "publishedDate": "2026-12-12T09:10:19-05:00",
     "scrapedAt": "2026-12-13T05:47:45.767841+00:00",
     "cve_ids_scraped": []
+  },
+  {
+    "id": "69e168621df9b11b",
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "summary_raw": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "publishedDate": "2026-12-13T11:44:43+05:30",
+    "scrapedAt": "2026-12-14T05:26:56.058093+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "e09c4e9a2870d8e0",
+    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+    "summary_raw": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "publishedDate": "2026-12-13T10:26:13-05:00",
+    "scrapedAt": "2026-12-14T05:26:57.144023+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "3f8f908243f5133f",
+    "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+    "summary_raw": "",
+    "source": "SANS Internet Storm Center",
+    "source_kind": "journalism",
+    "url": "https://isc.sans.edu/diary/rss/33620",
+    "publishedDate": "2026-12-14T02:00:02+00:00",
+    "scrapedAt": "2026-12-14T05:27:11.470606+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "748a32a65f82eb73",
+    "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+    "summary_raw": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems. &#xd;",
+    "source": "SANS Internet Storm Center",
+    "source_kind": "journalism",
+    "url": "https://isc.sans.edu/diary/rss/33618",
+    "publishedDate": "2026-12-13T15:02:32+00:00",
+    "scrapedAt": "2026-12-14T05:27:11.470698+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "e4e4675e72cde7da",
+    "title": "DSA-6711-1 jcodings - security update",
+    "summary_raw": "<a href=\"https://security-tracker.debian.org/tracker/DSA-6711-1\">https://security-tracker.debian.org/tracker/DSA-6711-1</a>",
+    "source": "Debian Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://lists.debian.org/debian-security-announce/2026/msg00634.html",
+    "publishedDate": "2026-12-13T00:00:00+00:00",
+    "scrapedAt": "2026-12-14T05:27:14.276693+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "43286dc14c2a83f7",
+    "title": "DSA-6710-1 openvpn - security update",
+    "summary_raw": "<a href=\"https://security-tracker.debian.org/tracker/DSA-6710-1\">https://security-tracker.debian.org/tracker/DSA-6710-1</a>",
+    "source": "Debian Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://lists.debian.org/debian-security-announce/2026/msg00633.html",
+    "publishedDate": "2026-12-13T00:00:00+00:00",
+    "scrapedAt": "2026-12-14T05:27:14.276747+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "360360c189b06872",
+    "title": "DSA-6709-1 gst-plugins-good1.0 - security update",
+    "summary_raw": "<a href=\"https://security-tracker.debian.org/tracker/DSA-6709-1\">https://security-tracker.debian.org/tracker/DSA-6709-1</a>",
+    "source": "Debian Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://lists.debian.org/debian-security-announce/2026/msg00632.html",
+    "publishedDate": "2026-12-13T00:00:00+00:00",
+    "scrapedAt": "2026-12-14T05:27:14.276787+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "ec79220592400ebb",
+    "title": "DSA-6708-1 gst-plugins-base1.0 - security update",
+    "summary_raw": "<a href=\"https://security-tracker.debian.org/tracker/DSA-6708-1\">https://security-tracker.debian.org/tracker/DSA-6708-1</a>",
+    "source": "Debian Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://lists.debian.org/debian-security-announce/2026/msg00631.html",
+    "publishedDate": "2026-12-13T00:00:00+00:00",
+    "scrapedAt": "2026-12-14T05:27:14.276821+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "4f279d15a5b896a1",
+    "title": "RHSA-2026:113932: Moderate: rpm security update",
+    "summary_raw": "An update for rpm is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "source": "Red Hat Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://access.redhat.com/errata/RHSA-2026:113932",
+    "publishedDate": "2026-12-14T03:49:34+00:00",
+    "scrapedAt": "2026-12-14T05:27:15.668302+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "009825db9fcc7d44",
+    "title": "Kernel prepatch 7.4-rc7",
+    "summary_raw": "The <a href=\"https://lwn.net/Articles/1113255/\">7.4-rc7</a> kernel prepatch has been\nreleased for testing.  Linus Torvalds is once again encouraging maintainers\nto get their pull requests together before the holidays.\n<p>\n<blockquote class=\"bq\">\n\tIf it didn't happen before the holidays, it sure as hell shouldn't\n\thappen *during* the holidays.\n<p>\n\tIn fact, just ignore that LLM noise for the season - just delete\n\tit.  No need to feel guilty about ignoring it.  The machines will\n\thappily repeat it endlessly later anyway, you're not missing\n\tanything important.\n</blockquote>\n<p>\nAs of -rc7, this development cycle has seen contributions from 3,463\ndevelopers, an astonishing 1,037 of whom are first-time kernel\ncontributors.  Subscribers can see <a href=\"https://lwn.net/ksdb/releases/v7.4/\">the KSDB\n7.4 page</a> for details.",
+    "source": "LWN.net",
+    "source_kind": "journalism",
+    "url": "https://lwn.net/Articles/1113256/",
+    "publishedDate": "2026-12-13T23:42:38+00:00",
+    "scrapedAt": "2026-12-14T05:27:16.905442+00:00",
+    "cve_ids_scraped": []
   }
 ]
