@@ -2,10 +2,19 @@
   "edition": "2026-12-11",
   "year": "2026",
   "editionLabel": "Dec 4 \u2013 11, 2026",
-  "generatedAt": "2026-12-14T08:46:35.343596+00:00",
-  "subjectLine": "Mass NemesIIS Exploitation Targets ASP.NET Keys; HashiCorp HCP Terraform Breached",
+  "generatedAt": "2026-12-15T12:09:34.751525+00:00",
+  "subjectLine": "BREAKING: US Government Agencies Hit by AI-Driven NemesIIS Attacks + More Inside",
   "weekIntro": "This week, enterprise perimeters face severe pressure from the mass exploitation of Microsoft IIS and ASP.NET machine keys alongside an unauthorized breach exposing HashiCorp HCP Terraform customer environments. Compounding these threats, active campaigns continue to pummel edge firewalls and long-standing Linux core components, underscoring the urgent need for credential rotation and rapid patch validation.",
   "articles": [
+    {
+      "id": "bee3b8a25342e7d4",
+      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+      "summary": "Dark Reading reports that a campaign powered by the Artex penetration\u2011testing framework has been targeting U.S. government agencies with the critical Microsoft IIS/ASP.NET vulnerability (CVE\u20112026\u2011142748, \u201cNemesIIS\u201d). The attacks are automated, AI\u2011driven, and show active exploitation against high\u2011value public sector infrastructure.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+      "tier": 1,
+      "publishedDate": "2026-12-14T22:32:08+00:00"
+    },
     {
       "id": "33f6785d4735a95c",
       "title": "Critical 'NemesIIS' and IIS Flaws Face Mass Exploitation to Harvest ASP.NET Machine Keys",
