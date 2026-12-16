@@ -3,7 +3,7 @@ Provider-agnostic LLM client with task-based model routing.
 
 Backends (Western/allied-origin only):
 - Groq (GPT-OSS 120b primary, 20b secondary; Llama models removed Sep 2026)
-- Gemini (3.8 Flash, 3.7 Flash, 3.1 Flash-Lite as fallback)
+- Gemini (4 Hydrogen primary, 3.8 Flash, 3.6 Flash, 3.5 Flash-Lite, 3.1 Flash-Lite as fallback)
 
 Each task maps to a specific model fallback chain. The editorial/synthesis
 chain never contains 8B — enforced by assertion.
@@ -28,33 +28,43 @@ TASK_CHAINS: dict[str, list[tuple[str, str]]] = {
     "discovery": [
         ("groq", "openai/gpt-oss-120b"),
         ("groq", "openai/gpt-oss-20b"),
+        ("gemini", "gemini-4-hydrogen"),
         ("gemini", "gemini-3.8-flash"),
-        ("gemini", "gemini-3.7-flash"),
+        ("gemini", "gemini-3.6-flash"),
+        ("gemini", "gemini-3.5-flash-lite"),
         ("gemini", "gemini-3.1-flash-lite"),
     ],
     "summarize": [
         ("groq", "openai/gpt-oss-120b"),
         ("groq", "openai/gpt-oss-20b"),
+        ("gemini", "gemini-4-hydrogen"),
         ("gemini", "gemini-3.8-flash"),
-        ("gemini", "gemini-3.7-flash"),
+        ("gemini", "gemini-3.6-flash"),
+        ("gemini", "gemini-3.5-flash-lite"),
         ("gemini", "gemini-3.1-flash-lite"),
     ],
     "editorial": [
         ("groq", "openai/gpt-oss-120b"),
+        ("gemini", "gemini-4-hydrogen"),
         ("gemini", "gemini-3.8-flash"),
-        ("gemini", "gemini-3.7-flash"),
+        ("gemini", "gemini-3.6-flash"),
+        ("gemini", "gemini-3.5-flash-lite"),
         ("gemini", "gemini-3.1-flash-lite"),
     ],
     "verify": [
         ("groq", "openai/gpt-oss-120b"),
+        ("gemini", "gemini-4-hydrogen"),
         ("gemini", "gemini-3.8-flash"),
-        ("gemini", "gemini-3.7-flash"),
+        ("gemini", "gemini-3.6-flash"),
+        ("gemini", "gemini-3.5-flash-lite"),
         ("gemini", "gemini-3.1-flash-lite"),
     ],
     "emergency": [
         ("groq", "openai/gpt-oss-120b"),
+        ("gemini", "gemini-4-hydrogen"),
         ("gemini", "gemini-3.8-flash"),
-        ("gemini", "gemini-3.7-flash"),
+        ("gemini", "gemini-3.6-flash"),
+        ("gemini", "gemini-3.5-flash-lite"),
         ("gemini", "gemini-3.1-flash-lite"),
     ],
 }
@@ -65,8 +75,10 @@ for _task in ("editorial", "verify"):
         assert "8b" not in _model.lower(), f"8B model in {_task} chain: {_model}"
 
 GEMINI_MODELS = [
+    "gemini-4-hydrogen",
     "gemini-3.8-flash",
-    "gemini-3.7-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
 ]
 
