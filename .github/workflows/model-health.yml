@@ -1,12 +1,12 @@
 name: Model health check
 
-# Probes every model in TASK_CHAINS every 15 days.
-# Opens a GitHub issue if any model has been removed (404).
+# Deep model probe — runs monthly. The weekly maintenance workflow handles
+# routine checks and auto-replacement; this is the standalone fallback.
 
 on:
   schedule:
-    # 1st and 15th of each month, 6 PM UTC (11 AM PT)
-    - cron: "0 18 1,15 * *"
+    # 15th of each month, 6 PM UTC (11 AM PT)
+    - cron: "0 18 15 * *"
   workflow_dispatch:
 
 permissions:

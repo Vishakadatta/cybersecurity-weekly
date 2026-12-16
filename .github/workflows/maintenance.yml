@@ -1,0 +1,261 @@
+name: Weekly maintenance
+
+# Weekly: model health + security audit.
+# Monthly (1st): full npm update + Dependabot/code-scanning review.
+
+on:
+  schedule:
+    # Every Monday at 14:00 UTC (6 AM PST / 7 AM PDT) — before the pipeline send.
+    - cron: "0 14 * * 1"
+    # 1st of month at 06:00 UTC for the full dependency update.
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: "What to run"
+        required: true
+        default: all
+        type: choice
+        options:
+          - all
+          - models_only
+          - security_only
+
+permissions:
+  contents: write
+  issues: write
+  security-events: read
+
+jobs:
+  maintenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      # ── Decide what to run ──
+      - name: Resolve scope
+        id: scope
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "scope=${{ inputs.scope }}" >> "$GITHUB_OUTPUT"
+          elif [ "$(date +%d)" = "01" ]; then
+            echo "scope=all" >> "$GITHUB_OUTPUT"
+          else
+            echo "scope=all" >> "$GITHUB_OUTPUT"
+          fi
+
+      # ── Python setup (model health) ──
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements-light.txt
+
+      - name: Install Python deps
+        run: pip install --upgrade pip && pip install -r scripts/requirements-light.txt
+
+      # ── 1. Model health check ──
+      - name: Model health check
+        if: steps.scope.outputs.scope != 'security_only'
+        id: health
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          cd scripts
+          python model_health.py 2>&1 | tee /tmp/health-output.txt
+          exit_code=${PIPESTATUS[0]}
+          echo "exit_code=$exit_code" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Auto-replace dead models
+        if: steps.health.outputs.exit_code == '1'
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          HEALTH_OUTPUT: ${{ steps.health.outputs.exit_code == '1' && '' || '' }}
+        run: |
+          export HEALTH_OUTPUT="$(cat /tmp/health-output.txt)"
+          cd scripts
+          python auto_update_models.py 2>&1 | tee /tmp/update-output.txt
+          update_exit=${PIPESTATUS[0]}
+          echo "Model auto-update exit: $update_exit"
+          if [ "$update_exit" != "0" ]; then
+            echo "auto_update_failed=true" >> "$GITHUB_ENV"
+          fi
+
+      # ── 2. Node setup (security audit) ──
+      - uses: actions/setup-node@v7
+        if: steps.scope.outputs.scope != 'models_only'
+        with:
+          node-version: 24
+
+      - name: Install Node deps
+        if: steps.scope.outputs.scope != 'models_only'
+        run: |
+          rm -rf node_modules package-lock.json
+          npm install --no-fund
+
+      - name: Security audit
+        if: steps.scope.outputs.scope != 'models_only'
+        id: audit
+        run: |
+          npm audit --omit=dev 2>&1 | tee /tmp/audit-output.txt
+          exit_code=${PIPESTATUS[0]}
+          echo "exit_code=$exit_code" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: npm audit fix (monthly)
+        if: steps.scope.outputs.scope != 'models_only' && hashFiles('package-lock.json') != ''
+        run: |
+          npm audit fix || true
+          npm audit fix || true
+
+      # ── 3. Commit any changes ──
+      - name: Commit and push
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing to update."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Weekly maintenance: auto-update $(date +%Y-%m-%d)"
+          git push
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # ── 4. Issue on dead models that couldn't be auto-fixed ──
+      - name: Open issue if auto-update failed
+        if: env.auto_update_failed == 'true'
+        run: |
+          gh label create model-dead --color D93F0B --force 2>/dev/null || true
+          BODY="**Weekly maintenance found dead models that could not be auto-replaced.**
+
+          $(cat /tmp/update-output.txt)
+
+          Health check output:
+          \`\`\`
+          $(cat /tmp/health-output.txt)
+          \`\`\`
+
+          Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+
+          EXISTING=$(gh issue list --label model-dead --state open --limit 1 --json number -q '.[0].number')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body "$BODY"
+          else
+            gh issue create \
+              --title "[maintenance] Dead models need manual update $(date +%Y-%m-%d)" \
+              --body "$BODY" \
+              --label model-dead,urgent \
+              --assignee Vishakadatta
+          fi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # ── 5. Issue on security audit failures ──
+      - name: Open issue on critical vulnerabilities
+        if: steps.audit.outputs.exit_code != '' && steps.audit.outputs.exit_code != '0'
+        run: |
+          gh label create security --color B60205 --force 2>/dev/null || true
+          BODY="**npm audit found vulnerabilities that need attention.**
+
+          \`\`\`
+          $(cat /tmp/audit-output.txt)
+          \`\`\`
+
+          Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+
+          EXISTING=$(gh issue list --label security --state open --limit 1 --json number -q '.[0].number')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body "$BODY"
+          else
+            gh issue create \
+              --title "[security] npm audit failures $(date +%Y-%m-%d)" \
+              --body "$BODY" \
+              --label security,urgent \
+              --assignee Vishakadatta
+          fi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # ── 6. Check code-scanning alerts ──
+      - name: Check code-scanning alerts
+        if: always() && steps.scope.outputs.scope != 'models_only'
+        run: |
+          ALERTS=$(gh api "repos/$GITHUB_REPOSITORY/code-scanning/alerts?state=open&per_page=1" --jq 'length' 2>/dev/null || echo "0")
+          if [ "$ALERTS" != "0" ]; then
+            gh label create security --color B60205 --force 2>/dev/null || true
+            BODY="There are open [code-scanning alerts]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/security/code-scanning). Review them."
+            EXISTING=$(gh issue list --label security --state open --limit 1 --json number -q '.[0].number')
+            if [ -n "$EXISTING" ]; then
+              gh issue comment "$EXISTING" --body "$BODY"
+            else
+              gh issue create \
+                --title "Open code-scanning alerts" \
+                --body "$BODY" \
+                --label security \
+                --assignee Vishakadatta
+            fi
+          fi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # ── 7. Check Dependabot alerts ──
+      - name: Check Dependabot alerts
+        if: always() && steps.scope.outputs.scope != 'models_only'
+        run: |
+          CRITICAL=$(gh api "repos/$GITHUB_REPOSITORY/dependabot/alerts?state=open&severity=critical&per_page=1" --jq 'length' 2>/dev/null || echo "0")
+          HIGH=$(gh api "repos/$GITHUB_REPOSITORY/dependabot/alerts?state=open&severity=high&per_page=1" --jq 'length' 2>/dev/null || echo "0")
+          if [ "$CRITICAL" != "0" ] || [ "$HIGH" != "0" ]; then
+            gh label create security --color B60205 --force 2>/dev/null || true
+            BODY="**Dependabot found critical/high vulnerabilities.**
+
+            - Critical: $CRITICAL
+            - High: $HIGH
+
+            Review: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/security/dependabot
+
+            Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+
+            EXISTING=$(gh issue list --label security --state open --limit 1 --json number -q '.[0].number')
+            if [ -n "$EXISTING" ]; then
+              gh issue comment "$EXISTING" --body "$BODY"
+            else
+              gh issue create \
+                --title "[security] Critical/high Dependabot alerts $(date +%Y-%m-%d)" \
+                --body "$BODY" \
+                --label security,urgent \
+                --assignee Vishakadatta
+            fi
+          fi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # ── Summary ──
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "## Weekly Maintenance"
+            echo ""
+            echo "### Model Health"
+            if [ -f /tmp/health-output.txt ]; then
+              echo '```'
+              cat /tmp/health-output.txt
+              echo '```'
+            else
+              echo "Skipped"
+            fi
+            echo ""
+            echo "### Security Audit"
+            if [ -f /tmp/audit-output.txt ]; then
+              VULN_LINE=$(grep -E "^found [0-9]+" /tmp/audit-output.txt || echo "see output")
+              echo "Result: $VULN_LINE"
+            else
+              echo "Skipped"
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
