@@ -1,6 +1,6 @@
 name: Weekly pipeline
 
-# Schedule table (all UTC, biased to PDT = UTC-7):
+# Schedule table (all UTC):
 # ┌─────────────────────┬─────────────────┬──────────────┬──────────────┐
 # │ Cron (UTC)          │ PT-summer (PDT) │ PT-winter    │ Action       │
 # ├─────────────────────┼─────────────────┼──────────────┼──────────────┤
@@ -11,10 +11,10 @@ name: Weekly pipeline
 # │ 0 15 * * 0          │ Sun 8:00 AM     │ Sun 7:00 AM  │ scrape+curate│
 # │ 0 19 * * 0          │ Sun 12:00 PM    │ Sun 11:00 AM │ finalize #1  │
 # │ 0 1 * * 1           │ Sun 6:00 PM     │ Sun 5:00 PM  │ final sweep  │
-# │ 0 12 * * 1          │ Mon 5:00 AM     │ Mon 4:00 AM  │ final LAST   │
-# │ 30 15 * * 1         │ Mon 8:30 AM     │ Mon 7:30 AM  │ send+deploy  │
+# │ 0 14 * * 1          │ Mon 7:00 AM     │ Mon 6:00 AM  │ final LAST   │
+# │ 0 17 * * 1          │ Mon 10:00 AM    │ Mon 9:00 AM  │ send+deploy  │
 # └─────────────────────┴─────────────────┴──────────────┴──────────────┘
-# Monday send completes before 10 AM PT in both DST states.
+# Monday send targets 9 AM PST / 10 AM PDT.
 
 on:
   schedule:
@@ -25,8 +25,8 @@ on:
     - cron: "0 15 * * 0"
     - cron: "0 19 * * 0"
     - cron: "0 1 * * 1"
-    - cron: "0 12 * * 1"
-    - cron: "30 15 * * 1"
+    - cron: "0 14 * * 1"
+    - cron: "0 17 * * 1"
   workflow_dispatch:
     inputs:
       stage:
@@ -85,8 +85,8 @@ jobs:
               "0 15 * * 0")  mode="scrape_curate_deadline" ;;
               "0 19 * * 0")  mode="only_finalize" ;;
               "0 1 * * 1")   mode="only_finalize" ;;
-              "0 12 * * 1")  mode="finalize_deadline" ;;
-              "30 15 * * 1") mode="only_send" ;;
+              "0 14 * * 1")  mode="finalize_deadline" ;;
+              "0 17 * * 1")  mode="only_send" ;;
               *)             mode="only_scrape" ;;
             esac
           fi
