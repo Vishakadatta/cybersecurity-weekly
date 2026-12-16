@@ -2,10 +2,37 @@
   "edition": "2026-12-11",
   "year": "2026",
   "editionLabel": "Dec 4 \u2013 11, 2026",
-  "generatedAt": "2026-12-15T12:09:34.751525+00:00",
-  "subjectLine": "BREAKING: US Government Agencies Hit by AI-Driven NemesIIS Attacks + More Inside",
+  "generatedAt": "2026-12-16T03:06:09.515793+00:00",
+  "subjectLine": "BREAKING: Self-Spreading NemesIIS Worm Targeting Vulnerable Servers + More Inside",
   "weekIntro": "This week, enterprise perimeters face severe pressure from the mass exploitation of Microsoft IIS and ASP.NET machine keys alongside an unauthorized breach exposing HashiCorp HCP Terraform customer environments. Compounding these threats, active campaigns continue to pummel edge firewalls and long-standing Linux core components, underscoring the urgent need for credential rotation and rapid patch validation.",
   "articles": [
+    {
+      "id": "69cb2faea04d6df8",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "summary": "Researchers disclosed a self\u2011spreading worm that leverages the newly patched critical ASP.NET remote\u2011code\u2011execution vulnerability to automatically compromise vulnerable Microsoft IIS servers.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "tier": 1,
+      "publishedDate": "2026-12-15T14:57:30+05:30"
+    },
+    {
+      "id": "0523098e828357b0",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "summary": "An AI\u2011driven threat actor is actively exploiting a newly patched critical vulnerability in Citrix NetScaler Service Virtual Machine (SVM) (CVE\u20112026\u2011xxxx), exfiltrating configuration data within a six\u2011hour window.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "tier": 1,
+      "publishedDate": "2026-12-15T18:05:00+05:30"
+    },
+    {
+      "id": "68e2ce8211dea154",
+      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+      "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation, creating a self\u2011propagating worm that scans for vulnerable IIS servers and compromises them automatically.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+      "tier": 1,
+      "publishedDate": "2026-12-15T17:46:26+00:00"
+    },
     {
       "id": "bee3b8a25342e7d4",
       "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
