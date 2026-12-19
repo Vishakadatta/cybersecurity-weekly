@@ -3392,5 +3392,115 @@
     "publishedDate": "2026-12-15T16:00:00+00:00",
     "scrapedAt": "2026-12-19T02:30:54.545543+00:00",
     "cve_ids_scraped": []
+  },
+  {
+    "id": "237f9ceaedca1265",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "summary_raw": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.\n\nA kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "publishedDate": "2026-12-19T12:53:54+05:30",
+    "scrapedAt": "2026-12-19T18:59:11.818523+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "492f9b46b46e28d3",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "summary_raw": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.\n\nThe company has described Interests as",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "publishedDate": "2026-12-19T12:27:04+05:30",
+    "scrapedAt": "2026-12-19T18:59:11.818607+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "712f9ddd456c9f3f",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "summary_raw": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.\n\nThe pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "publishedDate": "2026-12-19T12:19:06+05:30",
+    "scrapedAt": "2026-12-19T18:59:11.818676+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "69409391dcca332b",
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "summary_raw": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "publishedDate": "2026-12-19T10:26:32-05:00",
+    "scrapedAt": "2026-12-19T18:59:12.864074+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "6ef2aa8a40362a04",
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "summary_raw": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "publishedDate": "2026-12-19T10:17:34-05:00",
+    "scrapedAt": "2026-12-19T18:59:12.864152+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "0bf106b5d96d5e86",
+    "title": "RHSA-2026:119053: Important: php:7.4 security update",
+    "summary_raw": "An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "source": "Red Hat Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://access.redhat.com/errata/RHSA-2026:119053",
+    "publishedDate": "2026-12-19T08:56:19+00:00",
+    "scrapedAt": "2026-12-19T19:00:00.822523+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "42a292c58fb35045",
+    "title": "RHSA-2026:119052: Important: php:8.3 security update",
+    "summary_raw": "An update for the php:8.3 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "source": "Red Hat Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://access.redhat.com/errata/RHSA-2026:119052",
+    "publishedDate": "2026-12-19T08:11:37+00:00",
+    "scrapedAt": "2026-12-19T19:00:00.822600+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "1633b6e98a818cf5",
+    "title": "RHSA-2026:119046: Important: php:8.2 security update",
+    "summary_raw": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "source": "Red Hat Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://access.redhat.com/errata/RHSA-2026:119046",
+    "publishedDate": "2026-12-19T06:46:22+00:00",
+    "scrapedAt": "2026-12-19T19:00:00.822666+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "3a4892eabc4f6a38",
+    "title": "RHSA-2026:119028: Important: php:8.2 security update",
+    "summary_raw": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "source": "Red Hat Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://access.redhat.com/errata/RHSA-2026:119028",
+    "publishedDate": "2026-12-19T04:34:24+00:00",
+    "scrapedAt": "2026-12-19T19:00:00.822726+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "4b3e7516de7bf5b4",
+    "title": "RHSA-2026:119027: Important: php:8.2 security update",
+    "summary_raw": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.6 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "source": "Red Hat Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://access.redhat.com/errata/RHSA-2026:119027",
+    "publishedDate": "2026-12-19T04:02:39+00:00",
+    "scrapedAt": "2026-12-19T19:00:00.822803+00:00",
+    "cve_ids_scraped": []
   }
 ]
