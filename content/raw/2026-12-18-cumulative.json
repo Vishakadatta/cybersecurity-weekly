@@ -3502,5 +3502,71 @@
     "publishedDate": "2026-12-19T04:02:39+00:00",
     "scrapedAt": "2026-12-19T19:00:00.822803+00:00",
     "cve_ids_scraped": []
+  },
+  {
+    "id": "64c9a29ff2bc00dc",
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "summary_raw": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "publishedDate": "2026-12-20T10:26:44-05:00",
+    "scrapedAt": "2026-12-20T19:05:35.191055+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "a4c35f7c7a6c5255",
+    "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+    "summary_raw": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+    "source": "Dark Reading",
+    "source_kind": "journalism",
+    "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+    "publishedDate": "2026-12-18T20:11:56+00:00",
+    "scrapedAt": "2026-12-20T19:05:37.072771+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "ca4c1098008e95e1",
+    "title": "DSA-6723-1 chromium - security update",
+    "summary_raw": "<a href=\"https://security-tracker.debian.org/tracker/DSA-6723-1\">https://security-tracker.debian.org/tracker/DSA-6723-1</a>",
+    "source": "Debian Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://lists.debian.org/debian-security-announce/2026/msg00646.html",
+    "publishedDate": "2026-12-20T00:00:00+00:00",
+    "scrapedAt": "2026-12-20T19:05:52.021628+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "8129a1777bc799c0",
+    "title": "RHSA-2026:118609: Important: JWS Operator v2.3.5 for OpenShift",
+    "summary_raw": "The jboss-webserver/jws-rhel9-operator:2.3.5 container image is now available.",
+    "source": "Red Hat Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://access.redhat.com/errata/RHSA-2026:118609",
+    "publishedDate": "2026-12-18T22:59:25+00:00",
+    "scrapedAt": "2026-12-20T19:05:53.274309+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "1e1781950e88d81a",
+    "title": "Stable kernel for Sunday with one fix",
+    "summary_raw": "<p>Greg Kroah-Hartman has announced the release of the <a href=\"https://lwn.net/Articles/1115192/\">6.18.70</a> stable kernel update. This update <a href=\"https://lwn.net/ml/all/2026122017-jackal-earwig-87f1@gregkh/\">reverts two\ncommits</a> that were found to <a href=\"https://lwn.net/ml/all/ayfMlkuF8_AEwBTu@fysh.org/\">cause problems with\nping</a>. Affected users should upgrade.</p>",
+    "source": "LWN.net",
+    "source_kind": "journalism",
+    "url": "https://lwn.net/Articles/1115194/",
+    "publishedDate": "2026-12-20T17:40:20+00:00",
+    "scrapedAt": "2026-12-20T19:05:54.509183+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "bd3ff1a4f12c8a54",
+    "title": "Stable kernels for Saturday",
+    "summary_raw": "The\n<a href=\"https://lwn.net/Articles/1115167/\">7.3.10</a>,\n<a href=\"https://lwn.net/Articles/1115168/\">6.18.69</a>,\n<a href=\"https://lwn.net/Articles/1115169/\">6.12.123</a>,\n<a href=\"https://lwn.net/Articles/1115170/\">6.6.166</a>, and\n<a href=\"https://lwn.net/Articles/1115171/\">6.1.196</a>\nstable kernel updates have been released; each contains another set of\nimportant fixes.",
+    "source": "LWN.net",
+    "source_kind": "journalism",
+    "url": "https://lwn.net/Articles/1115166/",
+    "publishedDate": "2026-12-19T20:00:46+00:00",
+    "scrapedAt": "2026-12-20T19:05:54.509253+00:00",
+    "cve_ids_scraped": []
   }
 ]
