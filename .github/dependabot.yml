@@ -17,12 +17,13 @@ updates:
       time: "10:00"
       timezone: "America/Los_Angeles"
     open-pull-requests-limit: 5
-    labels:
-      - "dependencies"
-      - "ecosystem:npm"
     commit-message:
       prefix: "chore(deps)"
       include: "scope"
+    ignore:
+      # @astrojs/tailwind only supports Tailwind 3. Remove after moving to @tailwindcss/vite.
+      - dependency-name: "tailwindcss"
+        update-types: ["version-update:semver-major"]
     groups:
       astro-stack:
         patterns:
@@ -58,9 +59,6 @@ updates:
       time: "10:00"
       timezone: "America/Los_Angeles"
     open-pull-requests-limit: 5
-    labels:
-      - "dependencies"
-      - "ecosystem:pip"
     commit-message:
       prefix: "chore(deps)"
       include: "scope"
@@ -106,9 +104,6 @@ updates:
       time: "10:00"
       timezone: "America/Los_Angeles"
     open-pull-requests-limit: 3
-    labels:
-      - "dependencies"
-      - "ecosystem:github-actions"
     commit-message:
       prefix: "chore(actions)"
       include: "scope"
