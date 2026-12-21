@@ -25,6 +25,7 @@ permissions:
   contents: write
   issues: write
   security-events: read
+  vulnerability-alerts: read
 
 jobs:
   maintenance:
@@ -97,6 +98,12 @@ jobs:
           rm -rf node_modules package-lock.json
           npm install --no-fund
 
+      - name: npm audit fix
+        if: steps.scope.outputs.scope != 'models_only' && hashFiles('package-lock.json') != ''
+        run: |
+          npm audit fix || true
+          npm audit fix || true
+
       - name: Security audit
         if: steps.scope.outputs.scope != 'models_only'
         id: audit
@@ -105,12 +112,6 @@ jobs:
           exit_code=${PIPESTATUS[0]}
           echo "exit_code=$exit_code" >> "$GITHUB_OUTPUT"
           exit 0
-
-      - name: npm audit fix (monthly)
-        if: steps.scope.outputs.scope != 'models_only' && hashFiles('package-lock.json') != ''
-        run: |
-          npm audit fix || true
-          npm audit fix || true
 
       # ── 3. Commit any changes ──
       - name: Commit and push
@@ -156,84 +157,64 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      # ── 5. Issue on security audit failures ──
-      - name: Open issue on critical vulnerabilities
-        if: steps.audit.outputs.exit_code != '' && steps.audit.outputs.exit_code != '0'
-        run: |
-          gh label create security --color B60205 --force 2>/dev/null || true
-          BODY="**npm audit found vulnerabilities that need attention.**
-
-          \`\`\`
-          $(cat /tmp/audit-output.txt)
-          \`\`\`
-
-          Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
-
-          EXISTING=$(gh issue list --label security --state open --limit 1 --json number -q '.[0].number')
-          if [ -n "$EXISTING" ]; then
-            gh issue comment "$EXISTING" --body "$BODY"
-          else
-            gh issue create \
-              --title "[security] npm audit failures $(date +%Y-%m-%d)" \
-              --body "$BODY" \
-              --label security,urgent \
-              --assignee Vishakadatta
-          fi
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      # ── 6. Check code-scanning alerts ──
-      - name: Check code-scanning alerts
+      # ── 5. One issue for all security findings ──
+      - name: Report security findings
         if: always() && steps.scope.outputs.scope != 'models_only'
         run: |
-          ALERTS=$(gh api "repos/$GITHUB_REPOSITORY/code-scanning/alerts?state=open&per_page=1" --jq 'length' 2>/dev/null || echo "0")
-          if [ "$ALERTS" != "0" ]; then
-            gh label create security --color B60205 --force 2>/dev/null || true
-            BODY="There are open [code-scanning alerts]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/security/code-scanning). Review them."
+          REPORT=/tmp/security-report.md
+          : > "$REPORT"
+          UNREADABLE=0
+
+          # gh prints the error body to stdout, so a failed call must never be used as a count.
+          count_alerts() {
+            local out
+            if out=$(gh api "repos/$GITHUB_REPOSITORY/$1&state=open&per_page=100" --jq 'length'); then
+              echo "$out"
+            else
+              echo "unreadable"
+            fi
+          }
+
+          if [ -n "$AUDIT_EXIT" ] && [ "$AUDIT_EXIT" != "0" ]; then
+            {
+              echo "### npm audit"
+              echo '```'
+              cat /tmp/audit-output.txt
+              echo '```'
+            } >> "$REPORT"
+          fi
+
+          check() {
+            local name="$1" query="$2" link="$3" count
+            count=$(count_alerts "$query")
+            if [ "$count" = "unreadable" ]; then
+              echo "::error::Could not read $name alerts. Check the workflow permissions."
+              UNREADABLE=1
+            elif [ "$count" != "0" ]; then
+              echo "- $name: $count open. [Review]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/security/$link)" >> "$REPORT"
+            fi
+          }
+          check "Code scanning" "code-scanning/alerts?" "code-scanning"
+          check "Dependabot critical/high" "dependabot/alerts?severity=critical,high" "dependabot"
+
+          if [ -s "$REPORT" ]; then
+            printf '\nRun: %s\n' "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >> "$REPORT"
+            gh label create security --color B60205 --force
             EXISTING=$(gh issue list --label security --state open --limit 1 --json number -q '.[0].number')
             if [ -n "$EXISTING" ]; then
-              gh issue comment "$EXISTING" --body "$BODY"
+              gh issue comment "$EXISTING" --body-file "$REPORT"
             else
               gh issue create \
-                --title "Open code-scanning alerts" \
-                --body "$BODY" \
+                --title "[security] Weekly security findings $(date +%Y-%m-%d)" \
+                --body-file "$REPORT" \
                 --label security \
                 --assignee Vishakadatta
             fi
           fi
+          exit "$UNREADABLE"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      # ── 7. Check Dependabot alerts ──
-      - name: Check Dependabot alerts
-        if: always() && steps.scope.outputs.scope != 'models_only'
-        run: |
-          CRITICAL=$(gh api "repos/$GITHUB_REPOSITORY/dependabot/alerts?state=open&severity=critical&per_page=1" --jq 'length' 2>/dev/null || echo "0")
-          HIGH=$(gh api "repos/$GITHUB_REPOSITORY/dependabot/alerts?state=open&severity=high&per_page=1" --jq 'length' 2>/dev/null || echo "0")
-          if [ "$CRITICAL" != "0" ] || [ "$HIGH" != "0" ]; then
-            gh label create security --color B60205 --force 2>/dev/null || true
-            BODY="**Dependabot found critical/high vulnerabilities.**
-
-            - Critical: $CRITICAL
-            - High: $HIGH
-
-            Review: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/security/dependabot
-
-            Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
-
-            EXISTING=$(gh issue list --label security --state open --limit 1 --json number -q '.[0].number')
-            if [ -n "$EXISTING" ]; then
-              gh issue comment "$EXISTING" --body "$BODY"
-            else
-              gh issue create \
-                --title "[security] Critical/high Dependabot alerts $(date +%Y-%m-%d)" \
-                --body "$BODY" \
-                --label security,urgent \
-                --assignee Vishakadatta
-            fi
-          fi
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AUDIT_EXIT: ${{ steps.audit.outputs.exit_code }}
 
       # ── Summary ──
       - name: Summary
