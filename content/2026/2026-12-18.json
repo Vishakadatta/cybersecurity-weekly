@@ -1,0 +1,248 @@
+{
+  "edition": "2026-12-18",
+  "year": "2026",
+  "editionLabel": "Dec 11 \u2013 18, 2026",
+  "generatedAt": "2026-12-21T07:52:52.241109+00:00",
+  "subjectLine": "Critical Exploits in Cisco, ServiceNow, and Barracuda; 1Password Details Job Interview Breach",
+  "weekIntro": "This week's threat landscape is defined by aggressive zero-day exploitation across enterprise infrastructure, ranging from critical firewalls to AI management platforms. Coupled with sophisticated supply-chain compromises\u2014including hijacked GitHub accounts and AI agent rotsquatting\u2014security and DevOps teams must shift to continuous, machine-speed vulnerability operations to stay ahead of automated adversaries.",
+  "articles": [
+    {
+      "id": "18a8f2f67d7b8ddc",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 RCE Flaw in ASA and FTD Firewalls",
+      "summary": "Cisco disclosed an actively exploited CVSS 10.0 remote code execution flaw, tracked as CVE-2026-131524, affecting ASA and FTD firewall VPN web servers. The unauthenticated vulnerability allows attackers to execute code as root or crash devices. While initial fixes shipped in September hardening releases, four additional VPN flaws require immediate attention.",
+      "impact": "Unauthenticated attackers can achieve root-level code execution or cause persistent denial-of-service conditions on perimeter firewalls. Because the vulnerability affects the VPN web server and impacts over 190 software releases, exposed enterprise perimeters are at immediate risk of compromise.",
+      "action": "Apply the latest Cisco security advisories and patches immediately, and verify that all dependent VPN vulnerabilities disclosed alongside CVE-2026-131524 are fully remediated.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "publishedDate": "2026-12-17T00:19:03+05:30",
+      "cve_ids": [
+        "CVE-2026-131524"
+      ],
+      "affected_systems": [
+        "Cisco Secure Firewall ASA",
+        "Cisco Secure Firewall FTD"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "c2b894121577beff",
+      "title": "Critical ServiceNow AI Platform Sandbox Escape Exploited in Zero-Day Attacks",
+      "summary": "ServiceNow released patches for three vulnerabilities in the ServiceNow AI Platform, including CVE-2026-138442, a critical 9.3 CVSS sandbox escape flaw under active exploitation. The bug enables unauthenticated remote attackers to execute arbitrary code. The update also fixes an access control bypass (CVE-2026-133518) and a cross-site scripting flaw (CVE-2026-129922).",
+      "impact": "Unauthenticated remote code execution on ServiceNow instances gives attackers a direct path to compromise enterprise operations and sensitive platform data. Active exploitation prior to remediation indicates self-hosted environments remain at immediate risk until patched.",
+      "action": "Self-hosted organizations must immediately update ServiceNow AI Platform releases to the patched builds across Zurich, Australia, and Brazil regional versions.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "publishedDate": "2026-12-18T10:51:43+05:30",
+      "cve_ids": [
+        "CVE-2026-138442"
+      ],
+      "affected_systems": [
+        "ServiceNow AI Platform"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "f9a8b23a89fb60bd",
+      "title": "Critical Barracuda ESG Zero-Day Exploited for Root Access and Log Evasion",
+      "summary": "Attackers are actively exploiting a critical command injection vulnerability in Barracuda Email Security Gateway appliances to gain root access, install persistent malware, and delete log entries. CVE-2026-151754 carries a CVSS score of 9.2 and allows unauthenticated remote OS command execution via the web interface.",
+      "impact": "Compromised gateways allow attackers to achieve root-level control over perimeter email filters, enabling persistent access and log manipulation while potentially exposing internal communications.",
+      "action": "Immediately verify patch BNSF-40690 is installed or upgrade affected firmware to version 9.4.0.033, and restrict web interface access to trusted networks.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "publishedDate": "2026-12-17T14:06:28+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Barracuda Email Security Gateway (ESG) firmware versions before 9.4.0.033"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "397dab330672dc33",
+      "title": "SonicWall Patches Critical SMA 1000 Auth Bypass Targeted in Attacks",
+      "summary": "SonicWall released security updates for a critical authentication bypass vulnerability in its SMA 1000 Series management console REST API. Tracked as CVE-2026-152654 (CVSS 9.8), the flaw allows remote, unauthenticated attackers to read appliance configurations, alter security settings, and potentially gain underlying OS access via SSH. Active exploitation attempts targeting the vulnerability have been detected.",
+      "impact": "Unpatched appliances permit unauthenticated remote attackers to manipulate security controls and potentially achieve full system compromise if SSH is reachable. This exposes enterprise VPN infrastructure to administrative takeover and lateral network movement.",
+      "action": "Upgrade SonicWall SMA 1000 Series appliances to firmware version 12.4.3-04052 or higher immediately, and restrict management interface access to trusted networks.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "publishedDate": "2026-12-18T10:51:26+05:30",
+      "cve_ids": [
+        "CVE-2026-152654"
+      ],
+      "affected_systems": [
+        "SonicWall SMA 1000 Series (Models 6210, 7210, 8200v running firmware 12.4.3-03670 and older)"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "e164c92de51000c3",
+      "title": "1Password Breach Traced to Fake Job Interview Coding Exercise",
+      "summary": "Attackers compromised a 1Password developer's personal computer via a fake job interview coding exercise. The threat actor pivoted over SSH to steal a corporate GitHub token, then exploited deployment pipeline gaps to push unreviewed code to production and exfiltrate customer...",
+      "impact": "The breach highlights how social engineering targeting personal devices can pivot into corporate environments via active SSH sessions. It also demonstrates critical security risks when CD deployment pipelines fail to verify dual-person code review requirements on release tags.",
+      "action": "Enforce strict dual-authorization controls on automated deployment pipelines and mandate Endpoint Detection and Response (EDR) enforcement alongside short-lived SSH credentials on developer workstations.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "publishedDate": "2026-12-18T11:34:58+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "1Password backend services",
+        "GitHub"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "9899deee36c60c27",
+      "title": "Linux Kernel 'Dirty Wrap' Vulnerability (CVE-2026-145930) Allows Local Root Escalation and Container Escape",
+      "summary": "A critical Linux kernel flaw in the kTLS subsystem, tracked as CVE-2026-145930, enables unprivileged local users to achieve root execution and execute container escapes to host systems.",
+      "impact": "Shared servers, CI/CD build runners, and multi-tenant container hosts face severe compromise risks if local execution vectors are available to untrusted users.",
+      "action": "Update kernel packages immediately across all supported stable Linux distributions.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "publishedDate": "2026-12-17T00:56:51+05:30",
+      "cve_ids": [
+        "CVE-2026-145930"
+      ],
+      "affected_systems": [
+        "Ubuntu",
+        "Debian",
+        "Red Hat Enterprise Linux",
+        "Fedora",
+        "Linux Kernel"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "af1fcb95c075e132",
+      "title": "Critical Node.js 26 Flaw Enables Remote Code Execution via JSON Parsing",
+      "summary": "A critical memory corruption vulnerability (CVE-2026-143945) in Node.js 26's V8 engine allows unauthenticated remote code execution and service crashes. Triggered by deeply nested, malformed JSON payloads processed via JSON.parse(), the use-after-free flaw persists even if caught by application error handlers.",
+      "impact": "Attackers can crash web services or execute arbitrary code on servers running Node.js 26 by sending crafted JSON requests, bypassing application-level try/catch blocks and framework body parsers.",
+      "action": "Upgrade all Node.js 26 deployments to version 26.15.1 or later immediately and restart affected services.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "publishedDate": "2026-12-18T01:18:21+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Node.js 26",
+        "Node.js 27"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "25fccf9df3fabbff",
+      "title": "Redis Engineers' GitHub Accounts Hijacked in Supply Chain Attack",
+      "summary": "Attackers hijacked two Redis engineer GitHub accounts to push malicious secret-dumping workflows across nine repositories, exposing internal credentials and backup data from 26 customer databases.",
+      "impact": "Compromised build environments and exposed signing keys create severe risks of trojanized software updates and downstream package contamination. Security teams must treat build-pipeline credentials as high-privilege assets vulnerable to lateral movement.",
+      "action": "Audit GitHub Actions workflows, enforce strict environment branch restrictions and approval requirements, and rotate all exposed secrets and signing keys immediately.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "publishedDate": "2026-12-16T18:24:08+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Redis code repositories",
+        "packages.redis.io APT indexes",
+        "memtier_benchmark"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "63680ff5e096b169",
+      "title": "AI Agent 'Skill Rotsquatting' Exposes Fortune 500 Software Supply Chains",
+      "summary": "Bloom Security demonstrated 'skill rotsquatting,' a novel supply chain attack vector targeting AI agent skills. By registering abandoned software package names referenced in stale agent instructions, researchers triggered over 200,000...",
+      "impact": "Because AI agents execute skill commands under their own permission context, rotsquatting allows attackers to deliver malicious payloads directly into corporate environments.",
+      "action": "Audit internal and marketplace AI agent skills to verify dependency package ownership and restrict agent execution privileges.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "publishedDate": "2026-12-17T20:19:19+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "AI Agent Skills",
+        "AI Agent Infrastructure"
+      ],
+      "threat_actor": null,
+      "tier": 3
+    },
+    {
+      "id": "9f8fa196a1f04f68",
+      "title": "AI\u2011Driven Attack Platforms Like ARTEX Automate Breaches and Amplify Tech Debt",
+      "summary": "AI\u2011based autonomous penetration testing tools such as ARTEX, CyberStrikeAI, and Cairn have been weaponized to chain low\u2011level misconfigurations, unpatched software, and exposed credentials, delivering rapid administrative compromise across corporate and...",
+      "impact": "Security teams face a surge in noisy, automated intrusion attempts that bypass traditional zero\u2011day hunting and exploit widespread configuration drift, accelerating breach velocity and increasing outage risk.",
+      "action": "Deploy strict LLM usage controls, enforce credential hygiene, and prioritize rapid remediation of known misconfigurations and unpatched assets.",
+      "sources": [
+        {
+          "name": "Krebs on Security",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+        }
+      ],
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "publishedDate": "2026-12-16T03:00:29+00:00",
+      "cve_ids": [],
+      "affected_systems": [],
+      "threat_actor": null,
+      "tier": 3
+    }
+  ]
+}
