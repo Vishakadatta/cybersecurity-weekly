@@ -1861,5 +1861,60 @@
     "publishedDate": "2026-12-18T16:00:00+00:00",
     "scrapedAt": "2026-12-26T03:16:52.032801+00:00",
     "cve_ids_scraped": []
+  },
+  {
+    "id": "e2f7fc1710f01712",
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "summary_raw": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.\n\nIn a small number of cases, the breach also led",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "publishedDate": "2026-12-26T14:17:44+05:30",
+    "scrapedAt": "2026-12-26T19:15:17.232956+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "ae7e46dbea821d3f",
+    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
+    "summary_raw": "Australian fashion retailer Supr\u00e9 has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "publishedDate": "2026-12-26T12:16:11+05:30",
+    "scrapedAt": "2026-12-26T19:15:17.233048+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "d83bcec0872da022",
+    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "summary_raw": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an\u00a0ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "publishedDate": "2026-12-26T11:49:38-05:00",
+    "scrapedAt": "2026-12-26T19:15:18.293611+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "a5074d175fa4fdbc",
+    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "summary_raw": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "publishedDate": "2026-12-26T10:32:34-05:00",
+    "scrapedAt": "2026-12-26T19:15:18.293691+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "d2c15a6e4daa0fc9",
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "summary_raw": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "publishedDate": "2026-12-26T09:31:40-05:00",
+    "scrapedAt": "2026-12-26T19:15:18.293758+00:00",
+    "cve_ids_scraped": []
   }
 ]
