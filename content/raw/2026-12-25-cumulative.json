@@ -1916,5 +1916,38 @@
     "publishedDate": "2026-12-26T09:31:40-05:00",
     "scrapedAt": "2026-12-26T19:15:18.293758+00:00",
     "cve_ids_scraped": []
+  },
+  {
+    "id": "38569d1f2dc8e07e",
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "summary_raw": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "publishedDate": "2026-12-27T11:40:59-05:00",
+    "scrapedAt": "2026-12-27T19:27:40.788795+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "f3a6a4f5a1c8a7d8",
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "summary_raw": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "publishedDate": "2026-12-27T10:37:46-05:00",
+    "scrapedAt": "2026-12-27T19:27:40.788919+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "a92b9aedac3d6773",
+    "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+    "summary_raw": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.&#xd;",
+    "source": "SANS Internet Storm Center",
+    "source_kind": "journalism",
+    "url": "https://isc.sans.edu/diary/rss/33656",
+    "publishedDate": "2026-12-27T09:37:43+00:00",
+    "scrapedAt": "2026-12-27T19:27:55.694524+00:00",
+    "cve_ids_scraped": []
   }
 ]
