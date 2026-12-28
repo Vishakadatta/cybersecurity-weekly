@@ -256,6 +256,7 @@ jobs:
           UNSUBSCRIBE_URL: ${{ vars.UNSUBSCRIBE_URL || secrets.UNSUBSCRIBE_URL }}
         run: python scripts/finalize.py
       - name: Commit
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
