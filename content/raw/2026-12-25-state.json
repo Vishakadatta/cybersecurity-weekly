@@ -6,8 +6,35 @@
       "done": []
     },
     "curate": {
-      "status": "pending",
-      "done": []
+      "status": "complete",
+      "done": [
+        "237f9ceaedca1265",
+        "a9e7537bd023a9b5",
+        "320c4a6b64f254af",
+        "d7cddb018c40a7e4",
+        "9765bfb4dee5f9ce",
+        "c58bba3cf8bad236",
+        "db12d28c58622385",
+        "f6e4eec63a0cc75d",
+        "a9b9d618c8e515ee",
+        "6b4d6a6e3c7555b7",
+        "569512035d5a00f3",
+        "a3c0f02fc7bb1005",
+        "706ba8f0be1d697c",
+        "56073521aee27cf1",
+        "454c5edaf324d687",
+        "78730aea54ca817a",
+        "1110c745ed31b281",
+        "63c9d716134358be",
+        "cbe74a44eee06972",
+        "e2f7fc1710f01712",
+        "ae7e46dbea821d3f",
+        "d83bcec0872da022",
+        "a5074d175fa4fdbc",
+        "38569d1f2dc8e07e",
+        "f3a6a4f5a1c8a7d8",
+        "a92b9aedac3d6773"
+      ]
     },
     "finalize": {
       "status": "pending",
@@ -17,5 +44,5 @@
     }
   },
   "token_tally": {},
-  "updated_at": "2026-12-26T19:23:57.204828+00:00"
+  "updated_at": "2026-12-28T21:36:08.658730+00:00"
 }
