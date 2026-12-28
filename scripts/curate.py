@@ -46,6 +46,8 @@ Focus areas that should score higher:
 - Critical zero-days being actively exploited
 - Supply-chain attacks and nation-state campaigns
 
+IMPORTANT: Each output entry MUST include the EXACT same "id" string from the input. Copy the id character-for-character — do not regenerate, truncate, or modify it.
+
 Respond with a JSON object only, no prose, no markdown fences:
 { "articles": [ ... ] }
 """
@@ -202,14 +204,23 @@ def main():
         sys.exit(1)
 
     # Merge summaries into article store
-    # Build a case-insensitive lookup since LLMs may change hex ID casing
+    # Build lookups: case-insensitive ID + title-based fallback
     articles_by_id_lower = {k.lower(): v for k, v in articles_by_id.items()}
+    articles_by_title = {}
+    for a in articles_by_id.values():
+        t = a.get("title", "").strip().lower()
+        if t:
+            articles_by_title[t] = a
     merged_count = 0
     for summary in all_summaries:
         aid = summary.get("id")
         if not aid:
             continue
         target = articles_by_id.get(aid) or articles_by_id_lower.get(aid.lower())
+        if not target:
+            stitle = (summary.get("title") or "").strip().lower()
+            if stitle:
+                target = articles_by_title.get(stitle)
         if target:
             target["title"] = summary.get("title", target["title"])
             target["summary"] = summary.get("summary", "")
