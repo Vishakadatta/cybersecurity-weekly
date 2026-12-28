@@ -1,0 +1,280 @@
+{
+  "edition": "2026-12-25",
+  "year": "2026",
+  "editionLabel": "Dec 18 \u2013 25, 2026",
+  "generatedAt": "2026-12-28T23:49:32.787081+00:00",
+  "subjectLine": "Debian Anacron Backdoor Discovered, PaperCut Zero-Days Exploited, Linux TCP UAF Bypass",
+  "weekIntro": "Holiday disclosures brought severe operational threats this week, led by the discovery of a covert backdoor embedded in Debian and Ubuntu anacron packages alongside active AI-assisted zero-day attacks against PaperCut print servers. Systems and infrastructure engineers also face urgent patching cycles for single-connection Linux kernel TCP exploitation, edge networking hardware, and critical glibc vulnerabilities.",
+  "articles": [
+    {
+      "id": "e20a35b45bf7aaf4",
+      "title": "Backdoor Discovered in Debian Anacron Packages (2.3\u201146 to 2.3\u201153) Enables Root Code Execution",
+      "summary": "A hidden backdoor was inserted into Debian anacron (versions 2.3\u201146 through 2.3\u201153) in a December\u202f2025 bug\u2011fix commit. The implant checks for a 4\u202fKB /tmp/anacron\u2011XXXXXX file matching a hard\u2011coded SHA\u2011256 hash and, if present, executes the file as root. The same vulnerable packages are shipped in Ubuntu and Kali Linux.",
+      "impact": "Systems running the affected anacron packages can be compromised with root privileges by an attacker who can place the specially crafted temporary file, bypassing normal security controls.",
+      "action": "Run the Python detection script released by the researcher and upgrade to the patched anacron packages (Ubuntu already patched; monitor Debian for an official update).",
+      "sources": [
+        {
+          "name": "LWN.net",
+          "url": "https://lwn.net/Articles/1116500/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+        }
+      ],
+      "url": "https://lwn.net/Articles/1116500/",
+      "publishedDate": "2026-12-25T10:21:32-05:00",
+      "cve_ids": [],
+      "affected_systems": [
+        "Debian anacron 2.3-46",
+        "Debian anacron 2.3-47",
+        "Debian anacron 2.3-48",
+        "Debian anacron 2.3-49",
+        "Debian anacron 2.3-50",
+        "Debian anacron 2.3-51",
+        "Debian anacron 2.3-52",
+        "Debian anacron 2.3-53",
+        "Ubuntu anacron (same versions)",
+        "Kali Linux anacron (same versions)"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "af18d1c017e4f059",
+      "title": "PaperCut NG/MF Servers Under Active AI\u2011Assisted Zero\u2011Day Exploitation",
+      "summary": "PaperCut confirms that threat actors are actively exploiting multiple zero\u2011day flaws in internet\u2011facing NG and MF print\u2011management servers using AI\u2011generated, multi\u2011step attack chains, with fixes slated for release on December 28, 2026.",
+      "impact": "Security teams must assume compromise of any exposed PaperCut NG/MF instances until patches are applied, as attackers can create privileged accounts and alter admin rights.",
+      "action": "Immediately block public internet access to affected servers, monitor for the listed indicators of compromise, and apply the forthcoming patches as soon as they are released.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "publishedDate": "2026-12-24T08:02:50-05:00",
+      "cve_ids": [],
+      "affected_systems": [
+        "PaperCut NG",
+        "PaperCut MF"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "237f9ceaedca1265",
+      "title": "Google Project Zero Shows Single\u2011Connection Exploit for Critical Linux TCP Use\u2011After\u2011Free (CVE\u20112024\u2011xxxx / CVE\u20112026\u201198432)",
+      "summary": "Project Zero researcher Jann Horn demonstrated that the critical Linux kernel TCP race condition can be triggered over a single ordinary TCP connection, eliminating the need for Multipath TCP. The vulnerability, patched in October 2025, remains exploitable on any unpatched kernel version 4.4 onward, allowing remote code execution or denial\u2011of\u2011service.",
+      "impact": "Security teams must treat all Linux servers\u2014regardless of MPTCP configuration\u2014as vulnerable until the October kernel patch is applied, because the flaw can be abused remotely with a single connection. Unpatched systems risk full compromise with root privileges.",
+      "action": "Deploy the October 2025 kernel update immediately on all Linux hosts and verify the patch is active.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "publishedDate": "2026-12-19T12:53:54+05:30",
+      "cve_ids": [
+        "CVE-2024-xxxx"
+      ],
+      "affected_systems": [
+        "Linux kernel 4.4+",
+        "Linux kernel 6.x"
+      ],
+      "threat_actor": null,
+      "tier": 1
+    },
+    {
+      "id": "d7cddb018c40a7e4",
+      "title": "CISA Flags Critical Flaws in Cisco and Barracuda Edge Devices",
+      "summary": "CISA\u2019s Known Exploited Vulnerabilities catalog lists critical, actively exploited bugs in Cisco and Barracuda edge appliances, enabling remote code execution and network compromise.",
+      "impact": "Security teams must treat these vulnerabilities as immediate threats; unpatched edge devices expose the entire perimeter to takeover.",
+      "action": "Apply vendor patches or replace the affected hardware without delay.",
+      "sources": [
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
+        }
+      ],
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "publishedDate": "2026-12-18T18:38:26+00:00",
+      "cve_ids": [],
+      "affected_systems": [
+        "Cisco Edge Devices",
+        "Barracuda Edge Devices"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "7817774d5d0affaa",
+      "title": "Eclipse Adoptium Bot Hijacks Temurin 17 Marketplace Link with Stolen Signing Key",
+      "summary": "A compromised Eclipse Adoptium marketplace signing key was used by the adoptium\u2011bot account to replace the Linux Temurin\u202f17 download URL with a malicious host for four minutes, inserting forged signatures that still matched the original checksum.",
+      "impact": "Security teams relying on the Adoptium marketplace API may have fetched malicious binaries or experienced failed downloads, and the incident highlights the risk of exposed CI secrets in public logs.",
+      "action": "Rotate all Adoptium signing keys and CI secrets immediately, audit logs for unauthorized pull requests, and switch to verified download sources until the marketplace API is restored.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "publishedDate": "2026-12-25T11:39:38+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Eclipse Temurin 17 JDK",
+        "Eclipse Adoptium marketplace API"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "6db379bbc81eb79d",
+      "title": "Adminer 6.3.4 Patches Critical Pre\u2011Auth RCE; Official Docker Image Still Serves Vulnerable 6.3.2",
+      "summary": "Adminer released version 6.3.4 to fix a pre\u2011authentication remote code execution flaw that let unauthenticated users execute arbitrary commands via the login page\u2019s PostgreSQL driver. The official Docker image continues to point to the vulnerable 6.3.",
+      "impact": "The flaw bypasses password protection and can be exploited by sending a crafted NUL\u2011byte in the database name, leading to arbitrary code execution inside the container. Any environment running the default Docker image remains at risk.",
+      "action": "Update Adminer to 6.3.4 and republish or retag Docker images to use the patched version immediately.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "publishedDate": "2026-12-25T21:23:47+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Adminer web database management tool (versions 6.3.0\u20116.3.3)",
+        "Official Adminer Docker image (tag latest pointing to 6.3.2)"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "cbe74a44eee06972",
+      "title": "Forgejo Actions CI System Vulnerable; Disable Until Patch Released",
+      "summary": "Forgejo has disclosed an unpatched vulnerability that allows any authenticated user to exploit the Forgejo Actions continuous\u2011integration feature. The flaw enables privilege escalation within the CI environment, potentially compromising code repositories and build artifacts.",
+      "impact": "Security teams must treat any active Forgejo Actions deployment as a high\u2011risk vector for internal attackers, as compromised CI pipelines can lead to malicious code injection and data leakage.",
+      "action": "Disable Forgejo Actions on all instances until an official patch is published.",
+      "sources": [
+        {
+          "name": "LWN.net",
+          "url": "https://lwn.net/Articles/1115798/"
+        }
+      ],
+      "url": "https://lwn.net/Articles/1115798/",
+      "publishedDate": "2026-12-22T21:55:36+00:00",
+      "cve_ids": [],
+      "affected_systems": [
+        "Forgejo Actions"
+      ],
+      "threat_actor": null,
+      "tier": 2
+    },
+    {
+      "id": "a9b9d618c8e515ee",
+      "title": "Multiple Critical Glibc Flaws Disclosed for Ubuntu",
+      "summary": "Three new vulnerabilities (CVE-2026-146837, CVE-2026-146838, CVE-2026-148716) in Ubuntu\u2019s GNU C Library allow memory corruption via catopen, MB_CUR_MAX handling, and malformed DNS responses, potentially leading to crashes or remote code execution.",
+      "impact": "Exploitation can compromise the integrity of any service relying on glibc, including web servers, containers, and system utilities, increasing the risk of privilege escalation and data breach.",
+      "action": "Apply the updated glibc packages from Ubuntu\u2019s security repository immediately and restart affected services.",
+      "sources": [
+        {
+          "name": "Ubuntu Security Notices",
+          "url": "https://ubuntu.com/security/notices/USN-9923-1"
+        }
+      ],
+      "url": "https://ubuntu.com/security/notices/USN-9923-1",
+      "publishedDate": "2026-12-23T21:12:00+00:00",
+      "cve_ids": [
+        "CVE-2026-146837",
+        "CVE-2026-146838",
+        "CVE-2026-148716"
+      ],
+      "affected_systems": [
+        "Ubuntu GNU C Library"
+      ],
+      "threat_actor": null,
+      "tier": 3
+    },
+    {
+      "id": "b53c2986a4bf29d6",
+      "title": "Three client\u2011certificate authentication bypasses found in wolfSSL, all patched in recent releases",
+      "summary": "Security researcher Abhinav Agarwal discovered three distinct ways to bypass mutual TLS in wolfSSL, allowing a client that should fail verification to gain access. The flaws affect wolfSSL 5.9.2\u20115.9.",
+      "impact": "Teams using wolfSSL for TLS termination or embedded devices risk unauthorized access via forged client certificates until the library is updated. The issue also impacts nginx 1.28.1 deployments built against vulnerable wolfSSL versions.",
+      "action": "Upgrade wolfSSL to 5.9.6 or later and rebuild dependent services such as nginx with the patched library.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+        }
+      ],
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "publishedDate": "2026-12-25T14:45:38+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "wolfSSL 5.9.2",
+        "wolfSSL 5.9.4",
+        "wolfSSL 5.9.6",
+        "nginx 1.28.1 (when built against wolfSSL)"
+      ],
+      "threat_actor": null,
+      "tier": 3
+    },
+    {
+      "id": "ff19f4154fff0bdb",
+      "title": "Zero\u2011Click RCE Chain in Google Messages Enables Full Device Takeover",
+      "summary": "Researchers discovered a zero\u2011click remote code execution chain in Google Messages for Android that leverages a path\u2011traversal flaw in attachment handling, forged internal settings files, and a heap\u2011corruption bug to...",
+      "impact": "Security teams must treat Google Messages as a critical attack surface; the exploit can compromise any Android device running vulnerable versions of the app, potentially leading to data exfiltration, persistence, and lateral movement.",
+      "action": "Update Google Messages to the latest version that patches the attachment handling and related bugs, and enforce mobile device management policies that monitor for unauthorized app modifications.",
+      "sources": [
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+        }
+      ],
+      "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "publishedDate": "2026-12-21T23:39:44+05:30",
+      "cve_ids": [],
+      "affected_systems": [
+        "Google Messages (Android)"
+      ],
+      "threat_actor": null,
+      "tier": 3
+    },
+    {
+      "id": "a5074d175fa4fdbc",
+      "title": "Coinbase Confirms Exploit That Drained $80\u202fMillion in Crypto on Christmas Day",
+      "summary": "On December 25, 2026 attackers exploited a vulnerability in Coinbase\u2019s exchange platform, withdrawing more than $80 million in corporate cryptocurrency.",
+      "impact": "Security teams must recognize that even well\u2011funded exchanges can be compromised by undisclosed flaws, underscoring the need for aggressive vulnerability management and real\u2011time monitoring of transaction flows.",
+      "action": "Immediately audit and harden all exchange\u2011related services, enforce multi\u2011factor authentication for withdrawals, and implement continuous security testing with rapid patch cycles.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+        }
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "publishedDate": "2026-12-26T10:32:34-05:00",
+      "cve_ids": [],
+      "affected_systems": [
+        "Coinbase exchange platform"
+      ],
+      "threat_actor": null,
+      "tier": 3
+    }
+  ]
+}
