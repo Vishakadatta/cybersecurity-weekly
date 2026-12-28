@@ -202,18 +202,28 @@ def main():
         sys.exit(1)
 
     # Merge summaries into article store
+    # Build a case-insensitive lookup since LLMs may change hex ID casing
+    articles_by_id_lower = {k.lower(): v for k, v in articles_by_id.items()}
+    merged_count = 0
     for summary in all_summaries:
         aid = summary.get("id")
-        if aid and aid in articles_by_id:
-            articles_by_id[aid]["title"] = summary.get("title", articles_by_id[aid]["title"])
-            articles_by_id[aid]["summary"] = summary.get("summary", "")
-            articles_by_id[aid]["relevance_score"] = summary.get("relevance_score", 5)
-            articles_by_id[aid]["tags"] = summary.get("tags", [])
-            articles_by_id[aid]["cve_ids"] = summary.get("cve_ids", [])
-            articles_by_id[aid]["affected_systems"] = summary.get("affected_systems", [])
-            articles_by_id[aid]["threat_actor"] = summary.get("threat_actor")
-            articles_by_id[aid]["urgency"] = summary.get("urgency", "informational")
-            articles_by_id[aid]["source_quality"] = summary.get("source_quality", "reporting")
+        if not aid:
+            continue
+        target = articles_by_id.get(aid) or articles_by_id_lower.get(aid.lower())
+        if target:
+            target["title"] = summary.get("title", target["title"])
+            target["summary"] = summary.get("summary", "")
+            target["relevance_score"] = summary.get("relevance_score", 5)
+            target["tags"] = summary.get("tags", [])
+            target["cve_ids"] = summary.get("cve_ids", [])
+            target["affected_systems"] = summary.get("affected_systems", [])
+            target["threat_actor"] = summary.get("threat_actor")
+            target["urgency"] = summary.get("urgency", "informational")
+            target["source_quality"] = summary.get("source_quality", "reporting")
+            merged_count += 1
+        else:
+            print(f"  [WARN] Summary ID {aid!r} not found in article store", flush=True)
+    print(f"  Merged {merged_count}/{len(all_summaries)} summaries into article store", flush=True)
 
     enriched = list(articles_by_id.values())
     enriched.sort(key=lambda a: a.get("relevance_score", 0), reverse=True)
@@ -221,15 +231,20 @@ def main():
     with open(curated_file, "w") as f:
         json.dump(enriched, f, indent=2)
 
+    enriched_with_summary = sum(1 for a in enriched if a.get("summary"))
     if quota_hit:
         set_stage_status(state, "curate", "partial")
         save_state(edition, state)
         remaining = len(chunks) - (i if 'i' in dir() else 0)
         print(f"\nPARTIAL: curate checkpointed, ~{remaining} batches remaining")
+    elif merged_count == 0 and len(all_summaries) > 0:
+        print(f"\nERROR: LLM returned {len(all_summaries)} summaries but 0 merged (ID mismatch?)", file=sys.stderr)
+        set_stage_status(state, "curate", "partial")
+        save_state(edition, state)
     else:
         set_stage_status(state, "curate", "complete")
         save_state(edition, state)
-        print(f"\nSaved {len(enriched)} curated articles to {curated_file.name}")
+        print(f"\nSaved {len(enriched)} curated articles ({enriched_with_summary} enriched) to {curated_file.name}")
         print(f"Batches: {len(chunks) - failed_batches} succeeded, {failed_batches} failed")
 
     print(f"Top 5 by relevance:")
