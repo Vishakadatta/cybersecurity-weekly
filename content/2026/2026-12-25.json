@@ -2,10 +2,46 @@
   "edition": "2026-12-25",
   "year": "2026",
   "editionLabel": "Dec 18 \u2013 25, 2026",
-  "generatedAt": "2026-12-28T23:49:32.787081+00:00",
-  "subjectLine": "Debian Anacron Backdoor Discovered, PaperCut Zero-Days Exploited, Linux TCP UAF Bypass",
+  "generatedAt": "2026-12-29T00:52:53.327342+00:00",
+  "subjectLine": "BREAKING: HaloPSA urges self\u2011hosted users to go offline amid zero\u2011day  + More Inside",
   "weekIntro": "Holiday disclosures brought severe operational threats this week, led by the discovery of a covert backdoor embedded in Debian and Ubuntu anacron packages alongside active AI-assisted zero-day attacks against PaperCut print servers. Systems and infrastructure engineers also face urgent patching cycles for single-connection Linux kernel TCP exploitation, edge networking hardware, and critical glibc vulnerabilities.",
   "articles": [
+    {
+      "id": "60cc62fe113ab322",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "summary": "The Japanese Digital Agency disclosed an incident that exposed personal data of roughly 300,000 citizens via unauthorized access to the My Number government portal, leading to a temporary suspension of several online services.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "tier": 2,
+      "publishedDate": "2026-12-28T17:51:08-05:00"
+    },
+    {
+      "id": "574c930342af3379",
+      "title": "CryRaster Hides 64\u202fMB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "summary": "Researchers uncovered a sophisticated campaign that uses three seemingly innocuous npm packages to deliver a Windows remote\u2011access trojan. The malicious payload is concealed inside an SVG logo, evading typical package\u2011registry scans.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "tier": 2,
+      "publishedDate": "2026-12-28T21:34:50+05:30"
+    },
+    {
+      "id": "4f0ea43b164b5f1a",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "summary": "Threat actors pushed nine malicious versions of the Python library\u202fadalflow to PyPI within two hours. The packages contain a credential\u2011stealing payload that persists even after the library is uninstalled, representing a significant supply\u2011chain risk for developers.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "tier": 2,
+      "publishedDate": "2026-12-28T21:39:24+05:30"
+    },
+    {
+      "id": "88d1867898fb0b68",
+      "title": "HaloPSA urges self\u2011hosted users to go offline amid zero\u2011day attacks",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self\u2011hosted HaloPSA platforms used by IT service providers. Exploit code is publicly available and attacks are already observed in the wild, prompting the vendor to recommend taking affected instances offline until a patch is released.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "tier": 1,
+      "publishedDate": "2026-12-28T14:59:35-05:00"
+    },
     {
       "id": "e20a35b45bf7aaf4",
       "title": "Backdoor Discovered in Debian Anacron Packages (2.3\u201146 to 2.3\u201153) Enables Root Code Execution",
