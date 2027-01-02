@@ -1576,5 +1576,104 @@
     "publishedDate": "2026-12-28T16:00:00+00:00",
     "scrapedAt": "2027-01-02T03:38:22.357561+00:00",
     "cve_ids_scraped": []
+  },
+  {
+    "id": "37dbf287f786833b",
+    "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+    "summary_raw": "ProjectDiscovery has disclosed that artificial intelligence (AI) agents associated with its Neo autonomous AI security platform identified and exploited a number of security vulnerabilities to obtain code execution and push malicious code into \"nuclei-templates.\"\n\nIn a post-mortem report published on January 1, 2027, ProjectDiscovery said it ran a red team test against its own infrastructure on",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+    "publishedDate": "2027-01-02T22:40:18+05:30",
+    "scrapedAt": "2027-01-02T19:49:04.739678+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "1b874118d154f495",
+    "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+    "summary_raw": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin Console.\n\nThe scope of the breach is below -\n\n\n  Sign-on configuration information for about 11,000 customer",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+    "publishedDate": "2027-01-02T21:04:53+05:30",
+    "scrapedAt": "2027-01-02T19:49:04.739764+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "97a2372dda0b46bf",
+    "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+    "summary_raw": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today.\n\nAs a precaution, it also urged anyone who runs Alby Hub on their own hardware and has a linked Alby account to shut down the wallet for now. The company took its own services",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+    "publishedDate": "2027-01-02T18:00:52+05:30",
+    "scrapedAt": "2027-01-02T19:49:04.739847+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "e79470c85461d57a",
+    "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+    "summary_raw": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today.\n\nA message sent with a stolen credential lands in the customer's existing chat with that organization, under its real name and, on verified",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+    "publishedDate": "2027-01-02T17:55:16+05:30",
+    "scrapedAt": "2027-01-02T19:49:04.739913+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "9978571e905db47a",
+    "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+    "summary_raw": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday.\n\nThose users must set a new password before they can sign in to their central AlmaLinux account again.\n\nNone of the tracker's",
+    "source": "The Hacker News",
+    "source_kind": "journalism",
+    "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+    "publishedDate": "2027-01-02T17:30:38+05:30",
+    "scrapedAt": "2027-01-02T19:49:04.739979+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "1fb3509333180367",
+    "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+    "summary_raw": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+    "publishedDate": "2027-01-02T11:04:44-05:00",
+    "scrapedAt": "2027-01-02T19:49:05.785197+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "fd4f80496c7dace7",
+    "title": "The biggest cybersecurity and cyberattack stories of 2026",
+    "summary_raw": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the most impactful cybersecurity stories. [...]",
+    "source": "BleepingComputer",
+    "source_kind": "journalism",
+    "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+    "publishedDate": "2027-01-02T10:11:21-05:00",
+    "scrapedAt": "2027-01-02T19:49:05.785278+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "2de5f4ff6d6194e6",
+    "title": "I Was on Lex Fridman\u2019s Podcast",
+    "summary_raw": "<p>Late last year I sat down with Lex Fridman for a 3+ hour interview. It&#8217;s <a href=\"https://lexfridman.com/bruce-schneier\">been</a> <a href=\"https://www.youtube.com/watch?v=NljjYWP_4g0\">published</a> (transcript <a href=\"https://lexfridman.com/bruce-schneier-transcript\">here</a>).</p>\n<p>We talked about cryptography, AI, hacking&#8230;many of the topics I have written about over the decades. I enjoyed the interview. I was worried that it would be way too long, but the time flew by and it was all interesting. And so much left unsaid. Let&#8217;s see how well my AI cryptanalysis predictions hold up over the next few months.</p>",
+    "source": "Schneier on Security",
+    "source_kind": "journalism",
+    "url": "https://www.schneier.com/blog/archives/2027/01/i-was-on-lex-fridmans-podcast.html",
+    "publishedDate": "2027-01-02T15:56:14+00:00",
+    "scrapedAt": "2027-01-02T19:49:18.708276+00:00",
+    "cve_ids_scraped": []
+  },
+  {
+    "id": "a9f2b7a562d52853",
+    "title": "DSA-6745-1 srt - security update",
+    "summary_raw": "<a href=\"https://security-tracker.debian.org/tracker/DSA-6745-1\">https://security-tracker.debian.org/tracker/DSA-6745-1</a>",
+    "source": "Debian Security Advisories",
+    "source_kind": "advisory",
+    "url": "https://lists.debian.org/debian-security-announce/2027/msg00002.html",
+    "publishedDate": "2027-01-02T00:00:00+00:00",
+    "scrapedAt": "2027-01-02T19:49:23.053753+00:00",
+    "cve_ids_scraped": []
   }
 ]
